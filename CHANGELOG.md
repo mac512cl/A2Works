@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v1.0.3 – 2026-12-23
+- New: the Windows menu. When two or more documents are open, it lists Desktop (the start screen) and every open document, and goes to the one you choose. A check mark shows the current one.
+- New: documents without a name are called Untitled, Untitled 2 and so on, so they can be told apart.
+- Fixed: an entry still being typed in the spreadsheet or the database was lost when you chose New, Open, Close or Desktop. It is now accepted first.
+- Fixed: check marks in the menus did not always match the document after changing to another one.
+
 ## Software v1.0.2 – 2026-12-23
 - Fixed: a formula can be edited. Click it in the line above the sheet to put the cursor there; the arrows move the cursor inside it instead of changing cells.
 - New: while editing a formula, click a cell after an operator to insert its name at the cursor.
