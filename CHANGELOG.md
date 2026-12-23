@@ -1,5 +1,8 @@
 # Changelog
 
+## Software v1.0.9 – 2026-12-23
+- Changed: Show Formatting, Show Formulas and Table or Form are now Open Apple-Y. The zero they used in 1.0.8 looked the same as the letter O, which is Open.
+
 ## Software v1.0.8 – 2026-12-23
 - New: Undo in the word processor, the spreadsheet and the database (Edit > Undo, Open Apple-Z). It takes back the last change; choose it again to bring the change back. It goes back one step. With less than 384K of extra memory, a change to more than about 10K of a document cannot be undone.
 - Changed: Show Formatting, Show Formulas and Table or Form are now Open Apple-0, because Open Apple-Z is Undo.

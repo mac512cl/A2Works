@@ -1,4 +1,4 @@
-# A2Works 1.0.8: User Guide
+# A2Works 1.0.9: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
@@ -99,7 +99,7 @@ Text wraps as you type. Bold, underline, superscript and subscript are in the
 Style menu; alignment, spacing, indents and tab stops are in the Paragraph menu.
 These and the margins in Page Setup apply from the current paragraph on.
 
-- **Show Formatting (OA-0)** shows the formatting lines, which you can then delete.
+- **Show Formatting (OA-Y)** shows the formatting lines, which you can then delete.
 - **Header and Footer** open an area. What you type there prints on every page.
 - **Page Number** and **Date** (Style menu) insert values that are filled in when printing.
 - **Keep Together** marks lines that must not be split between pages.
@@ -140,7 +140,7 @@ Functions: @ABS @AND @AVG @CHOOSE @COUNT @ERROR @IF @INT @ISERROR @ISNA @LOOKUP
 | Sort rows by the current column | OA-A |
 | Cell format | OA-M |
 | Keep titles in view | OA-T |
-| Show formulas | OA-0 |
+| Show formulas | OA-Y |
 | Calculate now | OA-R |
 
 When you copy and paste formulas, their cell references are adjusted to the new
@@ -155,7 +155,7 @@ A new database starts with its list of categories (up to 30). Type each name,
 press Return after each one, and press Escape when done. Then use OA-I to insert
 records. There is room for 1,500 records with extra memory and 350 with 128K, if they are short enough to fit.
 
-- **OA-0** switches between the table and one record at a time.
+- **OA-Y** switches between the table and one record at a time.
 - **Dates and times:** when a category name contains "Date" or "Time", entries such as 12/25/87 are stored as dates, sort correctly and print as 25 Dec 87.
 - **OA-'** copies the entry from the record above.
 - **OA-A** sorts by the current category. Sort by the least important category first to sort by several.
