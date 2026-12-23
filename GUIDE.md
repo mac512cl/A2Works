@@ -1,0 +1,157 @@
+# A2Works 1.0: User Guide
+
+A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
+IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
+work people did with AppleWorks 2.0 and reads and writes the same document
+files. It is an original program, not a version of AppleWorks.
+
+## What you need
+
+- Apple IIe with 128K (extended 80-column card, double hi-res), Apple IIc, or Apple IIgs.
+- An 800K drive, a hard disk, or a card that holds disk images. The three 140K disks work with one 5.25-inch drive.
+- A mouse is optional. Everything has a keyboard equivalent.
+
+### Memory
+
+A2Works looks for extra memory when it starts and shows what it found at the
+bottom of the start screen.
+
+| Computer | Memory it uses | Open at once | Document size |
+|---|---|---|---|
+| 128K IIe or IIc | Built-in 128K | 1 document | About 25K |
+| IIe or IIc with an AE RamWorks-compatible card | Each 64K bank of the card | Up to 11 documents | About 60K |
+| IIgs | 64K blocks from the Memory Manager | Up to 11 documents | About 60K |
+
+With three or more extra banks, one bank keeps parts of the program in memory,
+so A2Works reads the disk much less.
+
+A2Works uses the memory of the /RAM disk. If /RAM holds files, A2Works warns
+you before it starts, because they would be lost. The empty /RAM disk comes back
+when you quit. The IIgs /RAM5 disk is not touched.
+
+## The disks
+
+| Image | Contents |
+|---|---|
+| A2Works-DeskTop-800K.po | Starts Apple II DeskTop, with A2Works and the samples. |
+| A2Works-800K.po | Starts A2Works directly. |
+| A2Works-140K-1-Writing.po | Start screen and word processor. |
+| A2Works-140K-2-Sheet.po | Start screen and spreadsheet. |
+| A2Works-140K-3-Data.po | Start screen and database. |
+
+The 140K disks all have the same volume name, so you can swap them in one drive
+when A2Works asks. Keep your documents on a separate disk; disks 2 and 3 are
+almost full.
+
+**From DeskTop:** open the A2Works disk and double-click A2Works.System, or
+double-click a document. When you quit, you return to DeskTop.
+
+**On a hard disk:** copy A2WORKS.SYSTEM and the A2WORKS folder to the same
+folder. To open documents by double-clicking, also copy A2WORKS.SYSTEM to the
+Extras folder next to them, under the name AWLaunch.system. It replaces
+DeskTop's own AppleWorks launcher, so keep a copy of that one.
+
+## The basics
+
+"OA" is the Open Apple key (Command on a IIgs).
+
+- **Menus:** use the mouse, or press Escape and then the arrows and Return. The menus show the OA shortcuts.
+- **Selecting:** drag with the mouse, or press OA-K, move with the arrows, and choose a command. OA-K again stops selecting.
+- **Dialogs:** Tab or the arrows move, Space picks, Return accepts, Escape cancels. The first character you type replaces what a field held.
+
+| Everywhere | Key |
+|---|---|
+| New document of this kind | OA-N |
+| Open, Close | OA-O, OA-W |
+| Save, Print | OA-S, OA-P |
+| Start screen (documents stay open with extra memory) | OA-D |
+| Quit | OA-Q |
+| Cut, Copy, Paste | OA-X, OA-C, OA-V |
+| Find | OA-F |
+| Beginning, end, places between | OA-1, OA-9, OA-2 to OA-8 |
+| Screen up, screen down | OA-Up, OA-Down |
+
+## Word processor
+
+Text wraps as you type. Bold, underline, superscript and subscript are in the
+Style menu; alignment, spacing, indents and tab stops are in the Paragraph menu.
+These and the margins in Page Setup apply from the current paragraph on.
+
+- **Show Formatting (OA-Z)** shows the formatting lines, which you can then delete.
+- **Header and Footer** open an area. What you type there prints on every page.
+- **Page Number** and **Date** (Style menu) insert values that are filled in when printing.
+- **Keep Together** marks lines that must not be split between pages.
+- **Print Merge** prints one copy for each record in a database. Mark the places with Merge Field (OA-M). Try LETTER with PEOPLE.
+- Plain text (TXT) files can be opened. To save plain text, print to "Text file on disk".
+
+## Spreadsheet
+
+There are 127 columns and 999 rows. Type a number, a formula or text. To enter
+text that starts like a number, type a quotation mark first. `\-` fills a cell
+with dashes. Start a formula with +, -, ( , a digit or @. While you type a
+formula, the arrows or the mouse point at cells.
+
+Operators: `+ - * / ^` and `< > = <= >= <>`. Ranges use three dots: `A1...A9`.
+
+Functions: @ABS @AND @AVG @CHOOSE @COUNT @ERROR @IF @INT @ISERROR @ISNA @LOOKUP
+@MAX @MIN @NA @NPV @OR @ROUND @SQRT @SUM
+
+| Command | Key |
+|---|---|
+| Edit the cell | OA-U |
+| Go to a cell | OA-G |
+| Clear | OA-B |
+| Insert rows | OA-I |
+| Column width | OA-L |
+| Sort rows by the current column | OA-A |
+| Cell format | OA-M |
+| Keep titles in view | OA-T |
+| Show formulas | OA-Z |
+| Calculate now | OA-R |
+
+When you paste formulas, A2Works asks if the references should follow the new
+place. Cell formats apply to cells that hold something. To protect cells, mark
+them as Protected in the cell format, then turn on "Protection in use" in
+Format > Standard.
+
+## Database
+
+A new database starts with its list of categories (up to 30). Type each name,
+press Return after each one, and press Escape when done. Then use OA-I to insert
+records. There is room for 1,500 records with extra memory and 350 with 128K, if they are short enough to fit.
+
+- **OA-Z** switches between the table and one record at a time.
+- **Dates and times:** when a category name contains "Date" or "Time", entries such as 12/25/87 are stored as dates, sort correctly and print as 25 Dec 87.
+- **OA-'** copies the entry from the record above.
+- **OA-A** sorts by the current category. Sort by the least important category first to sort by several.
+- **OA-R** chooses which records to show, with up to three rules.
+- **Categories (OA-G)** adds, renames and removes categories.
+- **Use as Standard Values** makes new records start as a copy of the current one.
+
+**Reports:** a database keeps up to 8. New Table (OA-T) prints columns, with
+totals (T), subtotals by group (G) and one calculated column (F). In its formula,
+the letters stand for categories and work runs from left to right, as in `D*2`.
+New Labels prints one block per record. OA-P then lists the reports.
+
+## Moving data between documents
+
+| From | To | How |
+|---|---|---|
+| Spreadsheet | Word processor | Edit > Copy as Text, then paste |
+| Spreadsheet | Database | Edit > Copy for Database, then paste |
+| Database | Word processor or spreadsheet | Edit > Copy as Text, then paste |
+
+The clipboard survives closing a document. It holds 28K with extra memory and
+2.5K with 128K.
+
+## Printing
+
+Choose the slot and the printer type: plain text, Epson/ESC-P, or ImageWriter.
+On a IIc the printer port is slot 1. A2Works remembers the choice until you quit.
+
+## Differences from AppleWorks 2.0
+
+- The spreadsheet has no split window and no choice of recalculation order.
+- The single-record view of the database lists the categories in order; you cannot move them around the screen.
+- There is no spelling checker, just as in AppleWorks 2.0.
+- Files use the AppleWorks 2.0 formats, checked against their published descriptions and by saving and reopening them in A2Works. They have not yet been tested in AppleWorks itself, so work on copies of important files.

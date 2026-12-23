@@ -1,0 +1,15 @@
+A2Works and A2Convert
+Copyright (c) 2026 José Ricci
+
+You may use, copy and share A2Works, A2Convert and their manuals free of
+charge, for personal, non-commercial use.
+
+You may not sell them, charge for them, or use them or include them in a
+commercial product or service.
+
+They are provided as they are, without warranty of any kind. The author is not
+responsible for any loss of data or other damage that comes from their use.
+
+These terms do not cover the software by others in the disk images: the
+toolkit and programs of the Apple II DeskTop project
+(https://github.com/a2stuff/a2d) and ProDOS 8. They belong to their authors.
