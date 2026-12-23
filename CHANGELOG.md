@@ -1,5 +1,8 @@
 # Changelog
 
+## Software v1.0.5 – 2026-12-23
+- Fixed: in the spreadsheet, a block selected across several columns was not marked completely on the screen. The selection itself was right.
+
 ## Software v1.0.4 – 2026-12-23
 - Changed: the volume of the disk with Apple II DeskTop is now called A2Desktop. It had the same name as the A2Works disk, so ProDOS and DeskTop could not use both at once. The programs are the same as in v1.0.3.
 

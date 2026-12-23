@@ -1,4 +1,4 @@
-# A2Works 1.0.4: User Guide
+# A2Works 1.0.5: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
