@@ -1,5 +1,8 @@
 # Changelog
 
+## Software v1.0.4 – 2026-12-23
+- Changed: the volume of the disk with Apple II DeskTop is now called A2Desktop. It had the same name as the A2Works disk, so ProDOS and DeskTop could not use both at once. The programs are the same as in v1.0.3.
+
 ## Software v1.0.3 – 2026-12-23
 - New: the Windows menu. When two or more documents are open, it lists Desktop (the start screen) and every open document, and goes to the one you choose. A check mark shows the current one.
 - New: documents without a name are called Untitled, Untitled 2 and so on, so they can be told apart.

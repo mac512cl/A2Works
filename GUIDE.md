@@ -1,4 +1,4 @@
-# A2Works 1.0.3: User Guide
+# A2Works 1.0.4: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
@@ -39,11 +39,14 @@ when you quit. The IIgs /RAM5 disk is not touched.
 | A2Works-140K-2-Sheet.po | Start screen and spreadsheet. |
 | A2Works-140K-3-Data.po | Start screen and database. |
 
+In ProDOS and DeskTop, the disk with DeskTop is called A2Desktop and the others
+are called A2Works, so the two 800K disks can be used at the same time.
+
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disks 2 and 3 are
 almost full.
 
-**From DeskTop:** open the A2Works disk and double-click A2Works.System, or
+**From DeskTop:** open the A2Desktop disk and double-click A2Works.System, or
 double-click a document. When you quit, you return to DeskTop.
 
 **On a hard disk:** copy A2WORKS.SYSTEM and the A2WORKS folder to the same
