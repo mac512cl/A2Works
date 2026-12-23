@@ -1,9 +1,8 @@
-# A2Works 1.0.9: User Guide
+# A2Works 2.0: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
-IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
-work people did with AppleWorks 2.0 and reads and writes the same document
-files. It is an original program, not a version of AppleWorks.
+IIc and IIgs, in the graphical style of the Apple II DeskTop. It opens and
+saves AppleWorks 2.0 documents.
 
 ## What you need
 
@@ -20,11 +19,10 @@ bottom of the start screen.
 |---|---|---|---|
 | 128K IIe or IIc | Built-in 128K | 1 document | About 25K |
 | IIe or IIc with an AE RamWorks-compatible card | Each 64K bank of the card | Up to 10 documents | About 60K |
-| IIgs | 64K blocks from the Memory Manager | Up to 10 documents | About 60K |
+| IIgs | 64K blocks assigned by the system | Up to 10 documents | About 60K |
 
-With three or more extra banks, one bank keeps parts of the program in memory,
-so A2Works reads the disk much less. With 384K or more, another bank holds what
-Undo needs.
+With more extra memory, A2Works also reads the disk less often, and Undo can
+take back larger changes.
 
 A2Works uses the memory of the /RAM disk. If /RAM holds files, A2Works warns
 you before it starts, because they would be lost. The empty /RAM disk comes back
@@ -44,8 +42,9 @@ In ProDOS and DeskTop, the disk with DeskTop is called A2Desktop and the others
 are called A2Works, so the two 800K disks can be used at the same time.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
-when A2Works asks. Keep your documents on a separate disk; disks 2 and 3 are
-almost full.
+when A2Works asks. Keep your documents on a separate disk; disk 1 has
+about 33K free and disks 2 and 3 about 17K. Programs take a
+little longer to start from them than from the 800K disks.
 
 **From DeskTop:** open the A2Desktop disk and double-click A2Works.System, or
 double-click a document. When you quit, you return to DeskTop.
@@ -75,6 +74,9 @@ DeskTop's own AppleWorks launcher, so keep a copy of that one.
 | Beginning, end, places between | OA-1, OA-9, OA-2 to OA-8 |
 | Undo, and again to redo | OA-Z |
 | Screen up, screen down | OA-Up, OA-Down |
+| Help: the keys of the program | OA-? |
+| Type over, or insert again | OA-E |
+| Clear to the end of an entry or line | Control-Y |
 
 **Undo:** Edit > Undo (OA-Z) takes back your last change: a command, an entry, or
 what you typed since you last moved the cursor. Choose it again to bring the
@@ -93,6 +95,15 @@ cursor stays where it is; the window returns to it when you type. The
 spreadsheet also has a bar for the columns. In file lists, double-click a name
 to open it.
 
+**Files from other programs:** when you open a text file, A2Works asks if it is
+text for the word processor, a DIF file (for a spreadsheet or a database), a
+VisiCalc sheet, or text with database records (one entry on each line, or
+separated by tabs).
+
+**On the start screen:** Disk > List Files (OA-L) lists a folder. Disk > Format a
+Disk prepares a new disk and erases everything on it. Setup > Document Folder
+chooses where Open looks first. Setup > Printers (OA-P) describes your printers.
+
 ## Word processor
 
 Text wraps as you type. Bold, underline, superscript and subscript are in the
@@ -103,7 +114,13 @@ These and the margins in Page Setup apply from the current paragraph on.
 - **Header and Footer** open an area. What you type there prints on every page.
 - **Page Number** and **Date** (Style menu) insert values that are filled in when printing.
 - **Keep Together** marks lines that must not be split between pages.
-- **Print Merge** prints one copy for each record in a database. Mark the places with Merge Field (OA-M). Try LETTER with PEOPLE.
+- **Find (OA-F)** looks for text, a marker (Page > Set Marker), a page, or a formatting command.
+- **Tab Stops (OA-T)** takes their places, such as `10 25 40`, or one number for a stop every so many characters.
+- **Show Page Breaks** (Print menu) shows where each page ends.
+- **Pause Here** and **Pause Each Page** stop the printer. **Keyboard Entry** (Style menu) asks for a text when you print.
+- **Page Setup** also chooses proportional letters, for printers that have them.
+- **Sticky Space** (OA-Space) keeps two words on one line.
+- **Print Merge** (Print menu) prints one copy for each record in a database. Mark the places with Merge Field (OA-M). Try LETTER with PEOPLE.
 - Plain text (TXT) files can be opened. To save plain text, print to "Text file on disk".
 
 ## Spreadsheet
@@ -121,7 +138,7 @@ pointing at a cell; then click in the formula or press OA-U.
 
 To select a block, click its first cell and then Shift-click the last one, or
 hold Shift and press the arrows. An arrow without Shift ends a selection made
-with the arrows. Programs can read the Shift key on a IIgs, on a Platinum IIe
+with the arrows. The Shift key works for this on a IIgs, on a Platinum IIe
 (with numeric keypad) and on a IIe with the shift key modification. On other
 IIe computers and on the IIc, Open Apple-click the last cell, or use OA-K.
 
@@ -142,12 +159,20 @@ Functions: @ABS @AND @AVG @CHOOSE @COUNT @ERROR @IF @INT @ISERROR @ISNA @LOOKUP
 | Keep titles in view | OA-T |
 | Show formulas | OA-Y |
 | Calculate now | OA-R |
+| Other window | OA-J |
 
 When you copy and paste formulas, their cell references are adjusted to the new
-place. If you cut them instead, they keep pointing at the same cells. Cell
-formats apply to cells that hold something. To protect cells, mark
-them as Protected in the cell format, then turn on "Protection in use" in
-Format > Standard.
+place. If you cut them instead, they keep pointing at the same cells. Number
+formats apply to cells that hold something.
+
+**Protection:** the cell format says if a cell takes everything, only labels,
+only values, or nothing. Format > Standard turns protection off and on for the
+whole sheet.
+
+**Two windows:** View > Split Side by Side or Split Top and Bottom shows two parts
+of the sheet. OA-J goes to the other one. Scroll Together moves both.
+
+**Order of calculation:** Calculate > By Rows or By Columns.
 
 ## Database
 
@@ -159,14 +184,18 @@ records. There is room for 1,500 records with extra memory and 350 with 128K, if
 - **Dates and times:** when a category name contains "Date" or "Time", entries such as 12/25/87 are stored as dates, sort correctly and print as 25 Dec 87.
 - **OA-'** copies the entry from the record above.
 - **OA-A** sorts by the current category. Sort by the least important category first to sort by several.
-- **OA-R** chooses which records to show, with up to three rules.
-- **Categories (OA-G)** adds, renames and removes categories.
+- **OA-R** chooses which records to show, with up to three rules joined with And or Or. Through takes a range.
+- **Categories (OA-G)** adds, inserts (OA-I), renames and removes categories.
+- **Arrange Form** (Layout menu) moves the entries of the single-record view with the arrows. Tab goes to the next one.
 - **Use as Standard Values** makes new records start as a copy of the current one.
 
 **Reports:** a database keeps up to 8. New Table (OA-T) prints columns, with
-totals (T), subtotals by group (G) and one calculated column (F). In its formula,
+totals (T), numbers aligned right (J), subtotals by group (G) and up to three
+calculated columns (F). R chooses the records of the report, and O its options:
+title, only the totals of groups, a new page for each group, and page setup. In its formula,
 the letters stand for categories and work runs from left to right, as in `D*2`.
-New Labels prints one block per record. OA-P then lists the reports.
+New Labels prints one block per record; each entry has a line and a column. Copy
+starts a report from another one. OA-P then lists the reports.
 
 ## Moving data between documents
 
@@ -181,12 +210,18 @@ The clipboard survives closing a document. It holds 28K with extra memory and
 
 ## Printing
 
-Choose the slot and the printer type: plain text, Epson/ESC-P, or ImageWriter.
-On a IIc the printer port is slot 1. A2Works remembers the choice until you quit.
+OA-P asks where to print: one of up to three printers, a text file, the
+clipboard, the screen, a DIF file (spreadsheet and database) or a text file with
+each entry on a line (database). Space stops for a moment, Escape cancels.
 
-## Differences from AppleWorks 2.0
+Describe the printers with Setup > Printers on the start screen: name, slot, type
+(Epson, ImageWriter, plain text or your own codes), line feeds, and a stop after
+each page. On a IIc the printer port is slot 1. File > Print Screen prints a
+picture of the screen on an Epson or an ImageWriter.
 
-- The spreadsheet has no split window and no choice of recalculation order.
-- The single-record view of the database lists the categories in order; you cannot move them around the screen.
-- There is no spelling checker, just as in AppleWorks 2.0.
-- Files use the AppleWorks 2.0 formats, checked against their published descriptions and by saving and reopening them in A2Works. They have not yet been tested in AppleWorks itself, so work on copies of important files.
+## Limits
+
+- A document can have about 60K with extra memory and about 25K with 128K. Divide a larger AppleWorks document in AppleWorks before you open it.
+- Quick File documents cannot be opened directly. Save them first as text (ASCII) or DIF files, or open and save them with AppleWorks.
+- If a printer does not print bold, underline or sizes correctly, compare its manual with the codes in Setup > Printers.
+- Keep a second copy of important documents on another disk.

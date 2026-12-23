@@ -1,5 +1,16 @@
 # Changelog
 
+## Software v2.0 – 2026-12-23
+- Added, word processor: markers and page numbers in Find, finding formatting, sticky spaces, pauses while printing, text from the keyboard, page breaks on the screen, tab stops, proportional letters.
+- Added, spreadsheet: two windows side by side or one above the other, calculation by rows or by columns, cells that allow only labels or only values, page setup saved with the sheet.
+- Added, database: moving the entries of the form, twelve kinds of condition joined with And, Or and Through, conditions and options for each report, three calculated columns, numbers aligned right, totals only, copies of reports, more options for labels, inserting categories.
+- Added, all programs: opening VisiCalc, DIF and text (ASCII) files as sheets or databases; printing to the screen, the clipboard and DIF files; up to three printers, also with your own codes; copies; pausing; Print Screen; a help window for the keys (Open Apple-?).
+- Added, start screen: list of files, formatting disks, printers, document folder. The settings are kept on the disk.
+- Changed: Print Merge and Document Size are in the Print menu. Open Apple-E is now typing over in all programs; Center has no key.
+- Changed: the programs on the 140K disks are compressed. The disks have free room again and start a little slower.
+- Fixed: quitting could crash on a machine with 128K. Subtotals of a grouped report could show the wrong group.
+- Not possible: opening Quick File documents, because their format has not been published.
+
 ## Software v1.0.9 – 2026-12-23
 - Changed: Show Formatting, Show Formulas and Table or Form are now Open Apple-Y. The zero they used in 1.0.8 looked the same as the letter O, which is Open.
 
