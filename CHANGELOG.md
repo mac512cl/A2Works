@@ -1,5 +1,8 @@
 # Changelog
 
+## Software v1.0.6 – 2026-12-23
+- Changed: in the spreadsheet, pasting a copied formula always adjusts its cell references to the new place, without asking. Formulas that are cut and pasted still point at the same cells.
+
 ## Software v1.0.5 – 2026-12-23
 - Fixed: in the spreadsheet, a block selected across several columns was not marked completely on the screen. The selection itself was right.
 

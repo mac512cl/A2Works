@@ -1,4 +1,4 @@
-# A2Works 1.0.5: User Guide
+# A2Works 1.0.6: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
@@ -128,8 +128,9 @@ Functions: @ABS @AND @AVG @CHOOSE @COUNT @ERROR @IF @INT @ISERROR @ISNA @LOOKUP
 | Show formulas | OA-Z |
 | Calculate now | OA-R |
 
-When you paste formulas, A2Works asks if the references should follow the new
-place. Cell formats apply to cells that hold something. To protect cells, mark
+When you copy and paste formulas, their cell references are adjusted to the new
+place. If you cut them instead, they keep pointing at the same cells. Cell
+formats apply to cells that hold something. To protect cells, mark
 them as Protected in the cell format, then turn on "Protection in use" in
 Format > Standard.
 
