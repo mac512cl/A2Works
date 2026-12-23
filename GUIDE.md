@@ -1,4 +1,4 @@
-# A2Works 1.0.6: User Guide
+# A2Works 1.0.7: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
@@ -109,6 +109,12 @@ press OA-U. The cursor goes where you click. Left and Right move it, Up goes to
 the start and Down to the end. Return accepts and Escape cancels. While you
 type a new formula, Left and Right also move the cursor, unless they are
 pointing at a cell; then click in the formula or press OA-U.
+
+To select a block, click its first cell and then Shift-click the last one, or
+hold Shift and press the arrows. An arrow without Shift ends a selection made
+with the arrows. Programs can read the Shift key on a IIgs, on a Platinum IIe
+(with numeric keypad) and on a IIe with the shift key modification. On other
+IIe computers and on the IIc, Open Apple-click the last cell, or use OA-K.
 
 Operators: `+ - * / ^` and `< > = <= >= <>`. Ranges use three dots: `A1...A9`.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## Software v1.0.7 – 2026-12-23
+- New: in the spreadsheet, hold Shift and click a cell to select everything from the current cell to that one. Shift with the arrows selects too, and an arrow without Shift ends that selection.
+- New: on computers where programs cannot read the Shift key (IIc, and IIe without numeric keypad or shift key modification), Open Apple-click does the same as Shift-click.
+- Fixed: pasting before anything had been copied could erase the current cell. It now says that the clipboard is empty.
+
 ## Software v1.0.6 – 2026-12-23
 - Changed: in the spreadsheet, pasting a copied formula always adjusts its cell references to the new place, without asking. Formulas that are cut and pasted still point at the same cells.
 
