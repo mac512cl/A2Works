@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v1.0.2 – 2026-12-23
+- Fixed: a formula can be edited. Click it in the line above the sheet to put the cursor there; the arrows move the cursor inside it instead of changing cells.
+- New: while editing a formula, click a cell after an operator to insert its name at the cursor.
+- New: in the database, click inside an entry you are typing to move the cursor.
+- Fixed: the cell name and the free memory disappeared from the top line when the sheet was scrolled during an entry.
+
 ## Software v1.0.1 – 2026-12-23
 - Fixed: with a RamWorks card, the start screen could list documents that did not exist.
 - Fixed: the scroll bars now show which part of the document is on the screen, and move the text without moving the cursor.

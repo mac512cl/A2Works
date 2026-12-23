@@ -1,4 +1,4 @@
-# A2Works 1.0.1: User Guide
+# A2Works 1.0.2: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
@@ -95,7 +95,13 @@ These and the margins in Page Setup apply from the current paragraph on.
 There are 127 columns and 999 rows. Type a number, a formula or text. To enter
 text that starts like a number, type a quotation mark first. `\-` fills a cell
 with dashes. Start a formula with +, -, ( , a digit or @. While you type a
-formula, the arrows or the mouse point at cells.
+formula, after an operator, the arrows or the mouse point at cells.
+
+To change what a cell holds, click its text in the line above the sheet, or
+press OA-U. The cursor goes where you click. Left and Right move it, Up goes to
+the start and Down to the end. Return accepts and Escape cancels. While you
+type a new formula, Left and Right also move the cursor, unless they are
+pointing at a cell; then click in the formula or press OA-U.
 
 Operators: `+ - * / ^` and `< > = <= >= <>`. Ranges use three dots: `A1...A9`.
 
