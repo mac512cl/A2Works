@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v1.0.8 – 2026-12-23
+- New: Undo in the word processor, the spreadsheet and the database (Edit > Undo, Open Apple-Z). It takes back the last change; choose it again to bring the change back. It goes back one step. With less than 384K of extra memory, a change to more than about 10K of a document cannot be undone.
+- Changed: Show Formatting, Show Formulas and Table or Form are now Open Apple-0, because Open Apple-Z is Undo.
+- Changed: with a large memory card, up to 10 documents can be open instead of 11. One bank holds what Undo needs.
+- Fixed: in the spreadsheet, typing in a cell while a block was selected could leave stray characters on the sheet.
+
 ## Software v1.0.7 – 2026-12-23
 - New: in the spreadsheet, hold Shift and click a cell to select everything from the current cell to that one. Shift with the arrows selects too, and an arrow without Shift ends that selection.
 - New: on computers where programs cannot read the Shift key (IIc, and IIe without numeric keypad or shift key modification), Open Apple-click does the same as Shift-click.
