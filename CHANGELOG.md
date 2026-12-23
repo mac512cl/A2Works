@@ -1,5 +1,15 @@
 # Changelog
 
+## Software v1.0.1 – 2026-12-23
+- Fixed: with a RamWorks card, the start screen could list documents that did not exist.
+- Fixed: the scroll bars now show which part of the document is on the screen, and move the text without moving the cursor.
+- New: hold the mouse button on a scroll bar arrow or track to keep moving.
+- New: the spreadsheet has a horizontal scroll bar. It shows 14 rows instead of 15 to make room for it.
+- Changed: File > New asks which kind of document to create.
+- Fixed: double-clicking a file in the Open window; the time allowed between clicks was too short.
+- Fixed: the last cell of a selection was drawn one line shorter than the others.
+- The start screen no longer has a scroll bar, which had no use there.
+
 ## Software v1.0 – 2026-12-23
 - First release: word processor, spreadsheet and database on the Apple II DeskTop toolkit.
 - Uses AE RamWorks-compatible memory (IIe, IIc) and extra IIgs memory to keep several documents open.

@@ -1,4 +1,4 @@
-# A2Works 1.0: User Guide
+# A2Works 1.0.1: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It covers the
@@ -61,7 +61,7 @@ DeskTop's own AppleWorks launcher, so keep a copy of that one.
 
 | Everywhere | Key |
 |---|---|
-| New document of this kind | OA-N |
+| New document (asks which kind) | OA-N |
 | Open, Close | OA-O, OA-W |
 | Save, Print | OA-S, OA-P |
 | Start screen (documents stay open with extra memory) | OA-D |
@@ -70,6 +70,12 @@ DeskTop's own AppleWorks launcher, so keep a copy of that one.
 | Find | OA-F |
 | Beginning, end, places between | OA-1, OA-9, OA-2 to OA-8 |
 | Screen up, screen down | OA-Up, OA-Down |
+
+**Scroll bars:** click an arrow for one line or the gray track for one screen,
+and hold the button to keep moving. Drag the white box to go anywhere. The
+cursor stays where it is; the window returns to it when you type. The
+spreadsheet also has a bar for the columns. In file lists, double-click a name
+to open it.
 
 ## Word processor
 
