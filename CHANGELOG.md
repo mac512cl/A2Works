@@ -1,5 +1,14 @@
 # Changelog
 
+## Software v2.5 – 2026-12-24
+
+- New: A2Convert 1.0, a separate program that comes with A2Works. It converts Word 97 (.doc) and Excel 97 (.xls) files and comma-separated text (.csv) to AppleWorks documents, and the other way round. It converts everything it can, and at the end a dialog lists the features that are not compatible with AppleWorks and were left out. It has its own manual, A2Convert-MANUAL.pdf.
+- New: a 32 MB hard disk image, A2Works-DeskTop-32MB.hdv, with Apple II DeskTop and all its accessories, A2Works, A2Convert and the samples. It comes with every version from now on.
+- New: a fourth 140K disk, with A2Convert. The two 800K disks have it too.
+- Fixed: a document after the 15th entry of a folder could not be opened. The fault was in all the versions before.
+- Known: the converted files have been read with LibreOffice and other programs, not with Word or Excel. The Apple II has no accented letters, so they lose their accents.
+- Checked: 463 Word and Excel files converted in the IIe emulator, with the same result as the reference build on another computer, with 8 MB of extra memory; 461 of them also with 128K (the other two need more memory). 380 AppleWorks documents converted to Office. Disk changes with a single 140K drive. Start and mouse in the IIgs emulator. A2Works compared with 2.4 in 38 sets of scripts and 26 random sessions.
+
 ## Software v2.4 – 2026-12-24
 - New: the size of a document depends on the memory that is free, not on a fixed limit of 60K. Open documents share all the memory, and at least 20K is kept for each one. A database holds up to 7,200 records with extra memory (1,500 before).
 - New: up to 10 documents open at once with 256K or more of extra memory; 3 with 64K, 6 with 128K and 9 with 192K.
