@@ -1,4 +1,4 @@
-# A2Works 2.0: User Guide
+# A2Works 2.1: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It opens and
@@ -43,7 +43,7 @@ are called A2Works, so the two 800K disks can be used at the same time.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
-about 33K free and disks 2 and 3 about 17K. Programs take a
+about 28K free and disks 2 and 3 about 13K. Programs take a
 little longer to start from them than from the 800K disks.
 
 **From DeskTop:** open the A2Desktop disk and double-click A2Works.System, or
@@ -85,9 +85,19 @@ change another document, Undo takes back that change instead. With less than
 384K of extra memory, a change to more than about 10K of a document cannot be
 undone.
 
-**Windows menu:** it appears at the end of the menu bar when two or more
-documents are open. Choose Desktop (the start screen) or a document to go to
-it. New documents are called Untitled, Untitled 2 and so on until you save them.
+**Windows:** drag the title of a document's window to move it, and the box in its
+bottom right corner to change its size. Windows stay inside the screen and move
+in steps of one character. With extra memory you see your other documents behind
+the one in use; click one to bring it to the front. A document that is almost as
+large as its memory allows can look empty while it is behind another one. In the
+word processor and the database, a window narrower than the screen has a bar at
+the bottom to see the rest of the columns.
+
+**Windows menu:** Move and Size do the same from the keyboard: use the arrows,
+then press Return, or Escape to leave the window as it was. Full Size makes the
+window as large as the screen. Desktop goes to the start screen. When two or
+more documents are open, choose one to go to it. New documents are called
+Untitled, Untitled 2 and so on until you save them.
 
 **Scroll bars:** click an arrow for one line or the gray track for one screen,
 and hold the button to keep moving. Drag the white box to go anywhere. The
@@ -205,7 +215,7 @@ starts a report from another one. OA-P then lists the reports.
 | Spreadsheet | Database | Edit > Copy for Database, then paste |
 | Database | Word processor or spreadsheet | Edit > Copy as Text, then paste |
 
-The clipboard survives closing a document. It holds 28K with extra memory and
+The clipboard survives closing a document. It holds 26K with extra memory and
 2.5K with 128K.
 
 ## Printing

@@ -1,5 +1,12 @@
 # Changelog
 
+## Software v2.1 – 2026-12-24
+- Added: each document has a window that can be moved and made larger or smaller, with the mouse (title and bottom right corner) or the keyboard (Windows menu: Move, Size, Full Size).
+- Added: with extra memory, the other open documents are visible behind the one in use. A click brings one to the front.
+- Added: a bar at the bottom in the word processor and the database when the window is narrower than the screen.
+- Changed: the Windows menu is always there while a document is open.
+- Changed: the clipboard holds 26K with extra memory (it was 28K). The 140K disks have less free room: 28K on disk 1, 13K on disks 2 and 3.
+
 ## Software v2.0 – 2026-12-23
 - Added, word processor: markers and page numbers in Find, finding formatting, sticky spaces, pauses while printing, text from the keyboard, page breaks on the screen, tab stops, proportional letters.
 - Added, spreadsheet: two windows side by side or one above the other, calculation by rows or by columns, cells that allow only labels or only values, page setup saved with the sheet.
