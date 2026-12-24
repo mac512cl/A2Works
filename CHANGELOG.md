@@ -1,5 +1,9 @@
 # Changelog
 
+## Software v2.2 – 2026-12-24
+- Changed: the scroll bars are thinner (13 dots wide instead of 20, 7 lines high instead of 10).
+- Changed: the text area is one character wider, and a full-size spreadsheet shows eight columns of the standard width instead of seven.
+
 ## Software v2.1 – 2026-12-24
 - Added: each document has a window that can be moved and made larger or smaller, with the mouse (title and bottom right corner) or the keyboard (Windows menu: Move, Size, Full Size).
 - Added: with extra memory, the other open documents are visible behind the one in use. A click brings one to the front.
