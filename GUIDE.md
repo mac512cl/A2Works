@@ -1,4 +1,4 @@
-# A2Works 2.5.1: User Guide
+# A2Works 2.6: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -106,7 +106,9 @@ when little is free. With 128K, keep documents under about 10K if you want to
 be able to undo.
 
 **Windows:** drag the title of a document's window to move it, and the box in its
-bottom right corner to change its size. Windows stay inside the screen and move
+bottom right corner to change its size. Click the box in the top right corner to
+fill the screen, and again to go back to the size before (the first time, about
+75% of the screen). Windows stay inside the screen and move
 in steps of one character. With extra memory you see your other documents behind
 the one in use; click one to bring it to the front. When the
 memory is almost full, the windows behind can look empty; the documents are
@@ -115,8 +117,8 @@ word processor and the database, a window narrower than the screen has a bar at
 the bottom to see the rest of the columns.
 
 **Windows menu:** Move and Size do the same from the keyboard: use the arrows,
-then press Return, or Escape to leave the window as it was. Full Size makes the
-window as large as the screen. Desktop goes to the start screen. When two or
+then press Return, or Escape to leave the window as it was. Full Size does
+the same as the box in the top right corner. Desktop goes to the start screen. When two or
 more documents are open, choose one to go to it. New documents are called
 Untitled, Untitled 2 and so on until you save them.
 

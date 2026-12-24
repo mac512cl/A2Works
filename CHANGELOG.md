@@ -1,5 +1,12 @@
 # Changelog
 
+## Software v2.6 – 2026-12-24
+
+- New: a box in the top right corner of the document windows. Click it to fill the screen, and again to go back to the place and size before. The first time, a window that has always filled the screen gets about 75% of it.
+- Changed: Windows > Full Size does the same as the new box, for use without a mouse.
+- The manuals have new pictures. A2Convert is still 1.0.1.
+- Checked: the box in the three programs in the IIe emulator, with 128K and with extra memory, with several documents, split sheets, scrolled documents and Undo, and in the IIgs emulator. Compared with 2.5.1 in 21 random sessions: outside the title of the window, the screens are the same.
+
 ## Software v2.5.1 – 2026-12-24
 
 - New: the About window of A2Works and of A2Convert (now 1.0.1), both manuals and the guide say that José Ricci designed them, with the date and the city of Rotterdam, and that the code was written with Claude. The Apple II screen has no accents, so the name is written Jose there.
