@@ -1,4 +1,4 @@
-# A2Works 2.3: User Guide
+# A2Works 2.4: User Guide
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It opens and
@@ -15,11 +15,21 @@ saves AppleWorks 2.0 documents.
 A2Works looks for extra memory when it starts and shows what it found at the
 bottom of the start screen.
 
-| Computer | Memory it uses | Open at once | Document size |
-|---|---|---|---|
-| 128K IIe or IIc | Built-in 128K | 1 document | About 25K |
-| IIe or IIc with an AE RamWorks-compatible card | Each 64K bank of the card | Up to 10 documents | About 60K |
-| IIgs | 64K blocks assigned by the system | Up to 10 documents | About 60K |
+| Computer | Extra memory | Open at once |
+|---|---|---|
+| 128K IIe or IIc | None | 1 document |
+| IIe or IIc with an AE RamWorks-compatible card | 64K | Up to 3 documents |
+| | 128K | Up to 6 documents |
+| | 192K | Up to 9 documents |
+| | 256K or more | Up to 10 documents |
+| IIgs | What the system can give A2Works | Up to 10 documents |
+
+The open documents share the memory, and each one takes what it needs. A
+document can use all the memory that is free, less about 20K kept for each of
+the other open ones, so there is always room to work on every document. The
+number at the top right of a document shows how much more it can grow. With
+128K, one document can be open at a time, and A2Works tells you if you ask for
+a second one.
 
 With more extra memory, A2Works also reads the disk less often, and Undo can
 take back larger changes.
@@ -81,15 +91,17 @@ DeskTop's own AppleWorks launcher, so keep a copy of that one.
 **Undo:** Edit > Undo (OA-Z) takes back your last change: a command, an entry, or
 what you typed since you last moved the cursor. Choose it again to bring the
 change back. It goes back one step, and it still works after you save. If you
-change another document, Undo takes back that change instead. With less than
-384K of extra memory, a change to more than about 10K of a document cannot be
-undone.
+change another document, Undo takes back that change instead. Undo keeps
+what a change replaces in the free memory, so a large change cannot be undone
+when little is free. With 128K, keep documents under about 10K if you want to
+be able to undo.
 
 **Windows:** drag the title of a document's window to move it, and the box in its
 bottom right corner to change its size. Windows stay inside the screen and move
 in steps of one character. With extra memory you see your other documents behind
-the one in use; click one to bring it to the front. A document that is almost as
-large as its memory allows can look empty while it is behind another one. In the
+the one in use; click one to bring it to the front. When the
+memory is almost full, the windows behind can look empty; the documents are
+safe. In the
 word processor and the database, a window narrower than the screen has a bar at
 the bottom to see the rest of the columns.
 
@@ -188,7 +200,7 @@ of the sheet. OA-J goes to the other one. Scroll Together moves both.
 
 A new database starts with its list of categories (up to 30). Type each name,
 press Return after each one, and press Escape when done. Then use OA-I to insert
-records. There is room for 1,500 records with extra memory and 350 with 128K, if they are short enough to fit.
+records. There is room for 7,200 records with extra memory and 350 with 128K, if they fit in the free memory.
 
 - **OA-Y** switches between the table and one record at a time.
 - **Dates and times:** when a category name contains "Date" or "Time", entries such as 12/25/87 are stored as dates, sort correctly and print as 25 Dec 87.
@@ -215,8 +227,8 @@ starts a report from another one. OA-P then lists the reports.
 | Spreadsheet | Database | Edit > Copy for Database, then paste |
 | Database | Word processor or spreadsheet | Edit > Copy as Text, then paste |
 
-The clipboard survives closing a document. It holds 26K with extra memory and
-2.5K with 128K.
+The clipboard survives closing a document. It holds up to 31K, or
+as much as fits in the free memory.
 
 ## Printing
 
@@ -231,7 +243,11 @@ picture of the screen on an Epson or an ImageWriter.
 
 ## Limits
 
-- A document can have about 60K with extra memory and about 25K with 128K. Divide a larger AppleWorks document in AppleWorks before you open it.
+- The size of a document depends on the free memory: about 20K with 128K, and much more with extra memory. If a file does not fit, A2Works opens the beginning as a new document with no name, so the file on disk is not changed.
+- With extra memory, a spreadsheet has up to 999 rows and 127 columns, and a database up to 7,200 records. With 128K, a database has up to 350 records.
+- Print Merge works with databases of up to about 190K.
+- A text or spreadsheet larger than the memory of AppleWorks may open in A2Works only. Save a document that you also use in AppleWorks at a size it can open.
+- The first time you go to the end of a very long text, A2Works counts its lines. At normal speed this takes about 10 seconds for each 100K. After that it is quick.
 - Quick File documents cannot be opened directly. Save them first as text (ASCII) or DIF files, or open and save them with AppleWorks.
 - If a printer does not print bold, underline or sizes correctly, compare its manual with the codes in Setup > Printers.
 - Keep a second copy of important documents on another disk.

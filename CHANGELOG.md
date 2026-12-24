@@ -1,5 +1,18 @@
 # Changelog
 
+## Software v2.4 – 2026-12-24
+- New: the size of a document depends on the memory that is free, not on a fixed limit of 60K. Open documents share all the memory, and at least 20K is kept for each one. A database holds up to 7,200 records with extra memory (1,500 before).
+- New: up to 10 documents open at once with 256K or more of extra memory; 3 with 64K, 6 with 128K and 9 with 192K.
+- New: with 128K, asking for a second document explains that it needs extra memory. As before, there one document can be open.
+- New: the clipboard holds up to 31K, or what fits in the free memory.
+- Changed: long texts keep the place of their lines, so after a change it is not necessary to count them all again. The first time you go to the end takes about 10 seconds for each 100K at 1 MHz.
+- Changed: with 128K, a new document has about 20K (21K to 25K before), and Undo needs some free memory: in a document of more than about 10K some changes cannot be undone.
+- Changed: some operations are slower than in 2.3 and most are about the same. Measured at 1 MHz: sorting 300 records takes 10.8 seconds instead of 9.9, opening a text file as a spreadsheet of 480 cells 62 instead of 52, a new entry in it 2.7 instead of 2.5.
+- Fixed: in a text, the cursor could go inside a hidden format command.
+- Fixed: with the formatting lines on the screen, pasting, deleting, or choosing a style at one of them could damage that line. Text put there now goes on a line of its own before it.
+- Files are the same as before: AppleWorks 2.0 documents.
+- Tested with a text of 500K, a spreadsheet of 999 rows and 30 columns (339K) and a database of 7,000 records (234K).
+
 ## Software v2.3 – 2026-12-24
 - Faster, with the same functions and results. Measured in an emulator at 1 MHz: in a spreadsheet with 480 cells, 128 of them formulas, an entry takes 1.8 seconds instead of 11.7 and a full calculation 7.6 instead of 15.3; scrolling the sheet down one screen 0.7 instead of 4.3; each letter typed in the word processor about 40% less; opening a 16K text file 6.9 seconds instead of 16; sorting a database of 300 records 8.1 instead of 22.8.
 - Changed: after an entry, the spreadsheet computes only the formulas that depend on it. Calculate Now still computes all of them.
