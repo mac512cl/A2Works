@@ -1,5 +1,10 @@
 # Changelog
 
+## Software v2.3 – 2026-12-24
+- Faster, with the same functions and results. Measured in an emulator at 1 MHz: in a spreadsheet with 480 cells, 128 of them formulas, an entry takes 1.8 seconds instead of 11.7 and a full calculation 7.6 instead of 15.3; scrolling the sheet down one screen 0.7 instead of 4.3; each letter typed in the word processor about 40% less; opening a 16K text file 6.9 seconds instead of 16; sorting a database of 300 records 8.1 instead of 22.8.
+- Changed: after an entry, the spreadsheet computes only the formulas that depend on it. Calculate Now still computes all of them.
+- Changed: the 140K disks have 1.5K to 2K less free space (27K, 11K and 12K).
+
 ## Software v2.2 – 2026-12-24
 - Changed: the scroll bars are thinner (13 dots wide instead of 20, 7 lines high instead of 10).
 - Changed: the text area is one character wider, and a full-size spreadsheet shows eight columns of the standard width instead of seven.
