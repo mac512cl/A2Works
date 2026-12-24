@@ -1,4 +1,7 @@
-# A2Works 2.5: User Guide
+# A2Works 2.5.1: User Guide
+
+Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
+Code written with Claude.
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It opens and
@@ -55,11 +58,11 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.0-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.0.1-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
-about 27K free and disks 2 and 3 about 11K. Programs take a
+about 17K free and disks 2 and 3 about 9K. Programs take a
 little longer to start from them than from the 800K disks.
 
 **From DeskTop:** open the A2Desktop disk and double-click A2Works.System, or

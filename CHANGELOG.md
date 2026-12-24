@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v2.5.1 – 2026-12-24
+
+- New: the About window of A2Works and of A2Convert (now 1.0.1), both manuals and the guide say that José Ricci designed them, with the date and the city of Rotterdam, and that the code was written with Claude. The Apple II screen has no accents, so the name is written Jose there.
+- Fixed in the manual and the guide: the free space on the 140K disks.
+- Everything else is as in 2.5.
+
 ## Software v2.5 – 2026-12-24
 
 - New: A2Convert 1.0, a separate program that comes with A2Works. It converts Word 97 (.doc) and Excel 97 (.xls) files and comma-separated text (.csv) to AppleWorks documents, and the other way round. It converts everything it can, and at the end a dialog lists the features that are not compatible with AppleWorks and were left out. It has its own manual, A2Convert-MANUAL.pdf.
