@@ -1,5 +1,14 @@
 # Changelog
 
+## Software v2.7 – 2026-12-25
+
+- Changed: in the word processor the line with the information is now at the foot of the window, and it also shows how the paragraph with the cursor is aligned: Align left, Center, Align right or Justify.
+- New: in the word processor, a click with Shift held selects from the cursor to the click. Open Apple and a click does the same on computers where Shift cannot be read. Shift and the arrows select too, as in the spreadsheet.
+- New: when text is selected by dragging, the text scrolls if the pointer goes above or below the window.
+- Fixed: after Escape ended a selection, the information went on saying Selecting.
+- A2Convert is still 1.0.1.
+- Checked: in the IIe emulator with 128K and with extra memory, and in the IIgs emulator, with whole and small windows. Compared with 2.6 in 28 random sessions: apart from the new line, the documents look the same.
+
 ## Software v2.6 – 2026-12-24
 
 - New: a box in the top right corner of the document windows. Click it to fill the screen, and again to go back to the place and size before. The first time, a window that has always filled the screen gets about 75% of it.

@@ -1,4 +1,4 @@
-# A2Works 2.6: User Guide
+# A2Works 2.7: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -141,7 +141,13 @@ chooses where Open looks first. Setup > Printers (OA-P) describes your printers.
 
 Text wraps as you type. Bold, underline, superscript and subscript are in the
 Style menu; alignment, spacing, indents and tab stops are in the Paragraph menu.
-These and the margins in Page Setup apply from the current paragraph on.
+These and the margins in Page Setup apply from the current paragraph on. The line
+at the foot of the window shows the line and column of the cursor, how the
+paragraph is aligned, and the free memory.
+
+To select text, drag over it; above or below the window the text scrolls. Or
+click where it starts, hold Shift and click where it ends. Shift and the arrows
+select too. Where Shift does nothing, use Open Apple-click or OA-K.
 
 - **Show Formatting (OA-Y)** shows the formatting lines, which you can then delete.
 - **Header and Footer** open an area. What you type there prints on every page.
