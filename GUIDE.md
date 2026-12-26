@@ -1,4 +1,4 @@
-# A2Works 2.9: User Guide
+# A2Works 2.9.1: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -12,6 +12,15 @@ saves AppleWorks 2.0 documents.
 - Apple IIe with 128K (extended 80-column card, double hi-res), Apple IIc, or Apple IIgs.
 - An 800K drive, a hard disk, or a card that holds disk images. The 140K disks work with one 5.25-inch drive.
 - A mouse is optional. Everything has a keyboard equivalent.
+
+### Color monitors
+
+On a IIgs, and on a IIe or IIc with an RGB card or adapter that has the Video-7
+modes, A2Works switches the color off by itself and the picture is black and
+white. On a IIe or IIc with a composite color monitor, letters have colored edges,
+because programs cannot switch the color off there: use the monochrome button of
+the monitor, or turn its color down. In an emulator of a IIe, choose a
+monochrome monitor or an RGB card with Video-7 modes.
 
 ### Memory
 
@@ -58,7 +67,7 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.1-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.1.1-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has

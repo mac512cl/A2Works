@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v2.9.1 – 2026-12-26
+
+- Changed: A2Works and A2Convert (now 1.1.1) switch the color off, so that the picture is black and white on color monitors: on the IIgs (RGB and composite), and on the IIe or IIc with an RGB card or adapter that has the Video-7 modes, or with a Le Chat Mauve Eve. Quitting switches it on again.
+- With the composite output of a IIe or IIc the color stays: the machine always sends it with graphics. The manual says what can be done.
+- Checked in an emulator of the IIgs and of the IIe with Video-7 modes, at the start, in the programs and after quitting. Not tested: Le Chat Mauve Eve, IIc, real machines.
+
 ## Software v2.9 – 2026-12-26
 
 - New: Night Mode, in the menu with the apple, inverts the whole screen: documents, menus, windows and the pointer. Normal video is the default. The choice is kept in the file SETTINGS and used at the next start.
