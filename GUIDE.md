@@ -1,4 +1,4 @@
-# A2Works 2.14.1: User Guide
+# A2Works 2.14.2: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -70,7 +70,7 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.2.6-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.2.7-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
@@ -274,10 +274,11 @@ OA-P asks where to print: one of up to three printers, a text file, the
 clipboard, the screen, a DIF file (spreadsheet and database) or a text file with
 each entry on a line (database). Space stops for a moment, Escape cancels.
 
-Describe the printers with Setup > Printers on the start screen: name, slot, type
-(Epson, ImageWriter, plain text or your own codes), line feeds, and a stop after
-each page. On a IIc the printer port is slot 1. File > Print Screen prints a
-picture of the screen on an Epson or an ImageWriter.
+Describe the printers with Setup > Printers on the start screen: mark one and
+choose Edit (or press E, or double-click it), and OK when you have finished. Each
+has a name, slot, type (Epson, ImageWriter, plain text or your own codes), line
+feeds, and a stop after each page. On a IIc the printer port is slot 1. File >
+Print Screen prints a picture of the screen on an Epson or an ImageWriter.
 
 ## Limits
 

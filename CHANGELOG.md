@@ -1,5 +1,10 @@
 # Changelog
 
+## Software v2.14.2 – 2026-12-26
+
+- Changed: Setup > Printers has a button Edit, which opens the marked printer (E and a double click do the same). OK and Return now close the list. The list of printer codes works the same way.
+- A2Convert is now 1.2.7, with no change in how it works.
+
 ## Software v2.14.1 – 2026-12-26
 
 - Fixed: printing on an Apple IIe with a Super Serial Card stopped with "The printer is not ready" and nothing was printed. This also affected Print Screen and could affect other interface cards.
