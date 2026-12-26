@@ -1,4 +1,4 @@
-# A2Works 2.14.2: User Guide
+# A2Works 2.15: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -70,7 +70,7 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.2.7-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.2.8-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
@@ -178,6 +178,7 @@ select too. Where Shift does nothing, use Open Apple-click or OA-K.
 - **Tab Stops (OA-T)** takes their places, such as `10 25 40`, or one number for a stop every so many characters.
 - **Show Page Breaks** (Print menu) shows where each page ends.
 - **Pause Here** and **Pause Each Page** stop the printer. **Keyboard Entry** (Style menu) asks for a text when you print.
+- **Page Setup** (Page menu) sets the margins and the paper; US Letter and A4 fill in its size. Go to the start of the text first to set the whole document. New texts have margins of 1 inch on all four sides.
 - **Page Setup** also chooses proportional letters, for printers that have them.
 - **Sticky Space** (OA-Space) keeps two words on one line.
 - **Print Merge** (Print menu) prints one copy for each record in a database. Mark the places with Merge Field (OA-M). Try LETTER with PEOPLE.
@@ -252,7 +253,7 @@ records. There is room for 7,200 records with extra memory and 350 with 128K, if
 **Reports:** a database keeps up to 8. New Table (OA-T) prints columns, with
 totals (T), numbers aligned right (J), subtotals by group (G) and up to three
 calculated columns (F). R chooses the records of the report, and O its options:
-title, only the totals of groups, a new page for each group, and page setup. In its formula,
+title, only the totals of groups, a new page for each group, and page setup, with US Letter and A4. In its formula,
 the letters stand for categories and work runs from left to right, as in `D*2`.
 New Labels prints one block per record; each entry has a line and a column. Copy
 starts a report from another one. OA-P then lists the reports.

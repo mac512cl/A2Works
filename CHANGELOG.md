@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v2.15 – 2026-12-26
+
+- New: Page Setup has the buttons US Letter and A4, which fill in the paper size, in the word processor, the spreadsheet and the database reports.
+- Changed: a new text starts with margins of 1 inch on all four sides (before, 0 at the top and 2 at the bottom). Existing files print as before.
+- A2Convert is now 1.2.8, with no change in how it works.
+
 ## Software v2.14.2 – 2026-12-26
 
 - Changed: Setup > Printers has a button Edit, which opens the marked printer (E and a double click do the same). OK and Return now close the list. The list of printer codes works the same way.
