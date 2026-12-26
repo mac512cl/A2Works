@@ -1,5 +1,13 @@
 # Changelog
 
+## Software v2.12 – 2026-12-26
+
+- Changed: windows are drawn by parts. A window that is moved is copied as it is, and only the place it leaves is drawn again. One that changes size keeps what is around it. Going to another document leaves the other windows and the desktop as they are. Moving and sizing take a quarter to a half of the time they took. Going to another document takes about a third less, and about a tenth less between full-screen documents of different kinds.
+- Fixed: with a smaller window in front of others, printing could say that there is no printer card.
+- Fixed: typing after selecting text left the text shown as selected.
+- Fixed: in the database, bits of an entry could stay on the screen next to the names of the categories.
+- A2Convert is now 1.2.3, with the same changes underneath and none in how it works.
+
 ## Software v2.11 – 2026-12-26
 
 - New: with extra memory, A2Works keeps the word processor, the spreadsheet, the database and the start screen in memory after you first use them. Going from one kind of document to another then needs no disk, and with 140K disks no change of disk. What they take is given back when documents need it: the number of K free is lower than before because of it. With 128K nothing changes.
