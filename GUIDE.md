@@ -1,4 +1,4 @@
-# A2Works 2.9.1: User Guide
+# A2Works 2.10: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -67,7 +67,7 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.1.1-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.2-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
@@ -105,6 +105,10 @@ DeskTop's own AppleWorks launcher, so keep a copy of that one.
 | Help: the keys of the program | OA-? |
 | Type over, or insert again | OA-E |
 | Clear to the end of an entry or line | Control-Y |
+
+**Cursor:** it blinks where the next character goes: in a text, in the line where
+you type an entry or a formula, and in the fields of a dialog. It stays still
+while you type or move it. The current cell of the spreadsheet does not blink.
 
 **Undo:** Edit > Undo (OA-Z) takes back your last change: a command, an entry, or
 what you typed since you last moved the cursor. Choose it again to bring the

@@ -1,5 +1,12 @@
 # Changelog
 
+## Software v2.10 – 2026-12-26
+
+- New: the text cursor blinks, about once a second: in the word processor, in the line where an entry or a formula is typed, in the entries of the database and in the fields of dialogs, also in A2Convert (now 1.2). It stays still while typing or moving. The cell marker of the spreadsheet does not blink.
+- Documents have the same memory as before, and typing takes the same time (58 and 60 ms per key in the word processor, 16 and 16 in the spreadsheet).
+- On a IIc and a IIc Plus the pace is set by counting, because the machine does not tell the time without interrupts: with an accelerator it blinks faster.
+- Checked in emulators of the IIe and the IIgs: all kinds of fields, menus and dialogs over the cursor, the mouse pointer on it, selections, night mode, 128K. Same screens, files and printouts as 2.9.1 in 62 scripts and 40 random sessions with the cursor still. Not tested: real machines and a real IIc.
+
 ## Software v2.9.1 – 2026-12-26
 
 - Changed: A2Works and A2Convert (now 1.1.1) switch the color off, so that the picture is black and white on color monitors: on the IIgs (RGB and composite), and on the IIe or IIc with an RGB card or adapter that has the Video-7 modes, or with a Le Chat Mauve Eve. Quitting switches it on again.
