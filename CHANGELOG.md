@@ -1,5 +1,9 @@
 # Changelog
 
+## Software v2.10.1 – 2026-12-26
+
+- Changed: the About windows of A2Works and A2Convert (now 1.2.1) no longer name the Apple II DeskTop project. Nothing else changes in the programs.
+
 ## Software v2.10 – 2026-12-26
 
 - New: the text cursor blinks, about once a second: in the word processor, in the line where an entry or a formula is typed, in the entries of the database and in the fields of dialogs, also in A2Convert (now 1.2). It stays still while typing or moving. The cell marker of the spreadsheet does not blink.
