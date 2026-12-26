@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v2.14 – 2026-12-26
+
+- Changed: selecting text in the word processor is about three times faster, with Shift and the arrow keys, with Mark and with the mouse: only the characters and lines that change are drawn. Moving the cursor up and down is faster too.
+- Fixed: joining two paragraphs with Delete near the end of a short document could leave lines repeated on the screen and the cursor in the wrong one. The document itself was right.
+- A2Convert has not changed (1.2.5).
+
 ## Software v2.13 – 2026-12-26
 
 - Changed: when a window changes its size, what it shows stays on the screen: only the rows and columns that are new are drawn. With the parts of the program that are now loaded once, sizing and moving a window take between a seventh and a third less time than in 2.12.1.
