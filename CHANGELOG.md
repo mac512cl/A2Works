@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v2.8 – 2026-12-26
+
+- Changed: the letters of the documents are now as thin as those of the Apple II in 80 columns, 7 pixels wide and 8 high. They were drawn for A2Works. The lines keep their distance, so that underlined text has room.
+- The same letters are used in the lists, the boxes to type in and A2Convert, which is now 1.0.3. Menus and the labels of dialogs have not changed.
+- Checked: all the screens of the two manuals in the IIe emulator, and the word processor in the IIgs emulator.
+
 ## Software v2.7.1 – 2026-12-26
 
 - A2Convert is now 1.0.2. A2Works itself has not changed since 2.7.
