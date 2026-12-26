@@ -1,5 +1,14 @@
 # Changelog
 
+## Software v2.11 – 2026-12-26
+
+- New: with extra memory, A2Works keeps the word processor, the spreadsheet, the database and the start screen in memory after you first use them. Going from one kind of document to another then needs no disk, and with 140K disks no change of disk. What they take is given back when documents need it: the number of K free is lower than before because of it. With 128K nothing changes.
+- Changed: going to another document draws less, so it is also faster by itself.
+- Fixed: when a text began with formatting, such as a centered or bold title, its first letter was not drawn under the cursor. The same happened next to formatting in the middle of a text.
+- Fixed: Style > Keyboard Entry asked for the text, but did not print it.
+- Fixed: A2Works could stop after Print Merge was canceled.
+- A2Convert is now 1.2.2, with the same changes underneath and none in how it works.
+
 ## Software v2.10.1 – 2026-12-26
 
 - Changed: the About windows of A2Works and A2Convert (now 1.2.1) no longer name the Apple II DeskTop project. Nothing else changes in the programs.

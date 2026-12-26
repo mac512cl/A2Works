@@ -1,4 +1,4 @@
-# A2Works 2.10.1: User Guide
+# A2Works 2.11: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -39,12 +39,15 @@ bottom of the start screen.
 The open documents share the memory, and each one takes what it needs. A
 document can use all the memory that is free, less about 20K kept for each of
 the other open ones, so there is always room to work on every document. The
-number at the top right of a document shows how much more it can grow. With
+number of K free in a document shows how much more it can grow. With
 128K, one document can be open at a time, and A2Works tells you if you ask for
 a second one.
 
 With more extra memory, A2Works also reads the disk less often, and Undo can
-take back larger changes.
+take back larger changes. When there is room, it keeps the word processor, the
+spreadsheet and the database in memory after you first use them, so going from
+one kind of document to another needs no disk. What they take is given back when
+your documents need it.
 
 A2Works uses the memory of the /RAM disk. If /RAM holds files, A2Works warns
 you before it starts, because they would be lost. The empty /RAM disk comes back
@@ -67,11 +70,11 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.2.1-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.2.2-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
-about 17K free and disks 2 and 3 about 9K. Programs take a
+about 15K free and disks 2 and 3 about 7K. Programs take a
 little longer to start from them than from the 800K disks.
 
 **From DeskTop:** open the A2Desktop disk and double-click A2Works.System, or
