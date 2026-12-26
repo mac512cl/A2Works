@@ -1,5 +1,10 @@
 # Changelog
 
+## Software v2.14.1 – 2026-12-26
+
+- Fixed: printing on an Apple IIe with a Super Serial Card stopped with "The printer is not ready" and nothing was printed. This also affected Print Screen and could affect other interface cards.
+- A2Convert is now 1.2.6, with the same change underneath and none in how it works.
+
 ## Software v2.14 – 2026-12-26
 
 - Changed: selecting text in the word processor is about three times faster, with Shift and the arrow keys, with Mark and with the mouse: only the characters and lines that change are drawn. Moving the cursor up and down is faster too.
