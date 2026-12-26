@@ -1,5 +1,10 @@
 # Changelog
 
+## Software v2.12.1 – 2026-12-26
+
+- Fixed: while a page printed to the screen waited for a key, the text cursor of the document could go on blinking over it.
+- A2Convert is now 1.2.4, with the same changes underneath and none in how it works.
+
 ## Software v2.12 – 2026-12-26
 
 - Changed: windows are drawn by parts. A window that is moved is copied as it is, and only the place it leaves is drawn again. One that changes size keeps what is around it. Going to another document leaves the other windows and the desktop as they are. Moving and sizing take a quarter to a half of the time they took. Going to another document takes about a third less, and about a tenth less between full-screen documents of different kinds.
