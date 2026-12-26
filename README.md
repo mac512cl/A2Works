@@ -44,7 +44,7 @@ A2Convert comes with A2Works. It converts Word 97 (.doc), Excel 97 (.xls) and co
 
 ## Status
 
-A2Works still has rough edges. It has been tested in emulators of the IIe and the IIgs, but not yet on real computers, on a IIc, or by exchanging files with the original AppleWorks. Work on copies of your documents. Suggestions and error reports are welcome in [Issues](../../issues).
+A2Works still has rough edges. It has been tested on a real Apple IIgs (ROM 01, with a 3 MB memory expansion) and in emulators of the IIe and the IIgs. It has not yet been tested on a real IIe, on a IIc, or by exchanging files with the original AppleWorks. Work on copies of your documents. Suggestions and error reports are welcome in [Issues](../../issues).
 
 ## More
 
