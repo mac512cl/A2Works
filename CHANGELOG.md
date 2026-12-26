@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v2.13 – 2026-12-26
+
+- Changed: when a window changes its size, what it shows stays on the screen: only the rows and columns that are new are drawn. With the parts of the program that are now loaded once, sizing and moving a window take between a seventh and a third less time than in 2.12.1.
+- Fixed: Sort in the spreadsheet stopped the program when all the selected rows were empty and below the last one in use. Now it asks for the rows to sort.
+- A2Convert is now 1.2.5, with the same changes underneath and none in how it works.
+
 ## Software v2.12.1 – 2026-12-26
 
 - Fixed: while a page printed to the screen waited for a key, the text cursor of the document could go on blinking over it.
