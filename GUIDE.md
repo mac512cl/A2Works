@@ -1,4 +1,4 @@
-# A2Works 2.8: User Guide
+# A2Works 2.9: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -58,7 +58,7 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.0.3-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.1-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
@@ -127,6 +127,11 @@ and hold the button to keep moving. Drag the white box to go anywhere. The
 cursor stays where it is; the window returns to it when you type. The
 spreadsheet also has a bar for the columns. In file lists, double-click a name
 to open it.
+
+**Night mode:** Night Mode, in the menu with the apple, turns the screen into
+white text on black, and back. A check mark shows that it is on. A2Works
+remembers it on its disk, and A2Convert follows it. What you print does not
+change.
 
 **Files from other programs:** when you open a text file, A2Works asks if it is
 text for the word processor, a DIF file (for a spreadsheet or a database), a

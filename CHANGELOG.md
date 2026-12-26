@@ -1,5 +1,12 @@
 # Changelog
 
+## Software v2.9 – 2026-12-26
+
+- New: Night Mode, in the menu with the apple, inverts the whole screen: documents, menus, windows and the pointer. Normal video is the default. The choice is kept in the file SETTINGS and used at the next start.
+- New: A2Convert, now 1.1, has the same choice and shares it with A2Works.
+- Print Screen always prints black on white.
+- Checked: over 600 screens in the IIe emulator are the exact opposite in night mode; 100 random sessions give the same screens as 2.8 in normal video; a short check in the IIgs emulator.
+
 ## Software v2.8 – 2026-12-26
 
 - Changed: the letters of the documents are now as thin as those of the Apple II in 80 columns, 7 pixels wide and 8 high. They were drawn for A2Works. The lines keep their distance, so that underlined text has room.
