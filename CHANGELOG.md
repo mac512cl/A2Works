@@ -1,5 +1,14 @@
 # Changelog
 
+## Software v2.7.1 – 2026-12-26
+
+- A2Convert is now 1.0.2. A2Works itself has not changed since 2.7.
+- Fixed: the dialog that A2Convert shows during a conversion was not drawn well: its corners were open and the bar had thick ends and a gap around the black part.
+- Fixed: the bar did not follow the work. It now counts all the parts of each conversion, grows as the time goes by, and reaches the end when the file is complete.
+- Changed: conversions are faster, most of all from AppleWorks documents and spreadsheets to Office 97. The files that come out are the same.
+- Changed: when the conversion ends, the dialog says One moment... while A2Convert comes back.
+- Checked: 928 files give exactly the same result as with 1.0.1; about 100 of them also in the IIe emulator, with 128K of memory and more; one in the IIgs emulator.
+
 ## Software v2.7 – 2026-12-25
 
 - Changed: in the word processor the line with the information is now at the foot of the window, and it also shows how the paragraph with the cursor is aligned: Align left, Center, Align right or Justify.
