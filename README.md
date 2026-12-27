@@ -38,6 +38,10 @@ The hard disk image and the A2Convert disk come with version 2.5 and later.
 | --- | --- | --- |
 | ![Word processor](docs/word-processor.png) | ![Spreadsheet](docs/spreadsheet.png) | ![Database](docs/database.png) |
 
+## Languages
+
+Since version 3.0, the menus, windows, messages and help can be in English, Dutch, French, German, Italian, Portuguese or Spanish. Choose the language with Setup > Language on the start screen. Each language is a plain text file, which you can correct with a text editor, or use to add another one. The 140K disks and A2Convert are in English only.
+
 ## A2Convert
 
 A2Convert comes with A2Works. It converts Word 97 (.doc), Excel 97 (.xls) and comma-separated (.csv) files to AppleWorks documents, and the other way round.

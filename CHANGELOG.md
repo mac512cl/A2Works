@@ -1,5 +1,17 @@
 # Changelog
 
+## Software v3.0 – 2026-12-27
+
+- New: languages. Setup > Language, on the start screen, changes menus, windows, messages and help at once. A2Works comes in English, Dutch, French, German, Italian, Portuguese and Spanish. It starts in English and remembers your choice. The list shows the names of the languages in the one that is in use.
+- New: a language is one plain text file in the folder A2WORKS/LANGUAGES, which you can write or correct with a text editor. The manual has a chapter about it. Letters with accents, and the German ß, are shown on the screen.
+- Documents, their files and what you print do not change with the language.
+- Changed: typing in the word processor is about four times faster, and letters typed while the screen is drawn are kept. Before, fast typing lost letters.
+- Changed: the About window says A2Works, with the version at the bottom. A2Convert does the same.
+- With 128K, a language other than English takes 5K to 8K of the memory for documents. The 140K disks have no room for languages and stay in English. A2Convert is in English only.
+- Changed: the 140K disks 1, 2 and 3 have less free space than before. Keep your documents on another disk.
+- Fixed: the question before replacing the rules of a report showed the characters \n instead of starting a new line.
+- A2Convert is now 1.2.10. Only its About window has changed.
+
 ## Software v2.16 – 2026-12-27
 
 - Changed: Save As has the list of the folder and the name in the same window. You open another folder in the list, without a second window. New Folder, printing to a file and A2Convert use the same window.

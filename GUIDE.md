@@ -1,4 +1,4 @@
-# A2Works 2.16: User Guide
+# A2Works 3.0: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -70,11 +70,11 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.2.9-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.2.10-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
-about 15K free and disks 2 and 3 about 7K. Programs take a
+about 9K free, and disks 2 and 3 are almost full. Programs take a
 little longer to start from them than from the 800K disks.
 
 **From DeskTop:** open the A2Desktop disk and double-click A2Works.System, or
@@ -155,6 +155,16 @@ the same way.
 white text on black, and back. A check mark shows that it is on. A2Works
 remembers it on its disk, and A2Convert follows it. What you print does not
 change.
+
+**Language:** A2Works starts in English. Setup > Language, on the start screen,
+lists the languages in the LANGUAGES folder, inside the A2WORKS folder of the disk: choose
+one, and menus, windows, messages and help change at once. This takes up to half a minute, and A2Works
+remembers it. Choose English in the same place to go back. A2Works
+comes in English, Dutch, French, German, Italian, Portuguese and Spanish.
+Your documents, and what you print, do not change. With 128K, a language other than English
+takes 5K to 8K of the memory for documents. The 140K disks have no room for
+languages, and A2Convert is in English only. To add a language, see
+"Making a language".
 
 **Files from other programs:** when you open a text file, A2Works asks if it is
 text for the word processor, a DIF file (for a spreadsheet or a database), a
@@ -287,6 +297,20 @@ choose Edit (or press E, or double-click it), and OK when you have finished. Eac
 has a name, slot, type (Epson, ImageWriter, plain text or your own codes), line
 feeds, and a stop after each page. On a IIc the printer port is slot 1. File >
 Print Screen prints a picture of the screen on an Epson or an ImageWriter.
+
+## Making a language
+
+A language is a plain text file in the folder A2WORKS/LANGUAGES. Copy ENGLISH to a file with the
+name of your language, open it in a text editor, and change what follows each `=`.
+Then choose it in Setup > Language; choose it again after each change.
+
+- Leave the number and the `=` as they are. A text that is missing or empty shows in English, so you can do a part and go on another day.
+- `\n` starts a new line, and `\_` is a space at the start or end of a text. Keep them where the English has them.
+- Accents go before their letter: `\'a` `` \`a `` `\^a` `\"a` `\~n` `\,c` `\oa` `\/o`. `\?` and `\!` are the opening signs of Spanish. A language can have up to 20 different letters with accents.
+- Keep each text about as long as the English one.
+- `\ss` is the German ß.
+- The line `Language:` at the start has the name for the list, in English.
+- The other files in the folder, such as ESPANOL and DEUTSCH, are complete examples.
 
 ## Limits
 
