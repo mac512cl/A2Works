@@ -1,4 +1,4 @@
-# A2Works 2.15: User Guide
+# A2Works 2.16: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -70,7 +70,7 @@ A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.2.8-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.2.9-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
 when A2Works asks. Keep your documents on a separate disk; disk 1 has
@@ -141,8 +141,15 @@ Untitled, Untitled 2 and so on until you save them.
 **Scroll bars:** click an arrow for one line or the gray track for one screen,
 and hold the button to keep moving. Drag the white box to go anywhere. The
 cursor stays where it is; the window returns to it when you type. The
-spreadsheet also has a bar for the columns. In file lists, double-click a name
-to open it.
+spreadsheet also has a bar for the columns. Lists in
+dialogs have the same bar.
+
+**Opening and saving:** both windows show the files of a folder; the line that
+starts with Prefix says which one. Double-click a folder to open it, or mark it
+with the up and down arrows and press Return. Up (or Tab) goes up one folder and
+Volumes shows the disks. When you save, type the name below the list, or click a
+file to take its name; A2Works asks before it replaces a file. New Folder works in
+the same way.
 
 **Night mode:** Night Mode, in the menu with the apple, turns the screen into
 white text on black, and back. A check mark shows that it is on. A2Works

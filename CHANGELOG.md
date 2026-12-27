@@ -1,5 +1,12 @@
 # Changelog
 
+## Software v2.16 – 2026-12-27
+
+- Changed: Save As has the list of the folder and the name in the same window. You open another folder in the list, without a second window. New Folder, printing to a file and A2Convert use the same window.
+- New: Open, Save As and the other lists have a complete scroll bar, with a box that you can drag.
+- New: Prefix: before the current folder, in Open and in Save As. If the path is long, its end is what shows.
+- A2Convert is now 1.2.9, with the same changes.
+
 ## Software v2.15 – 2026-12-26
 
 - New: Page Setup has the buttons US Letter and A4, which fill in the paper size, in the word processor, the spreadsheet and the database reports.
