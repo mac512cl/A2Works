@@ -1,6 +1,6 @@
 # A2Works
 
-A word processor, a spreadsheet and a database for the Apple IIe, IIc and IIgs, in the graphical style of the Apple II DeskTop. A2Works covers the work of AppleWorks 2.0 and opens and saves the same document files. It is an original program.
+A word processor, a spreadsheet and a database for the Apple IIe, IIc and IIgs, in the graphical style of the Apple II DeskTop. A2Works covers the work of AppleWorks 2.0 and opens and saves the same document files. Its word processor also opens and saves documents of the AppleWorks GS word processor, with several typefaces. It is an original program.
 
 ![Three documents open at once: a letter, a database and a spreadsheet](docs/three-windows.png)
 
@@ -31,12 +31,23 @@ A2Works finds and uses RamWorks-compatible memory cards in the IIe and IIc, and 
 | `A2Works-140K-2-Sheet.po` | Start screen and spreadsheet |
 | `A2Works-140K-3-Data.po` | Start screen and database |
 | `A2Works-140K-4-Convert.po` | A2Convert |
+| `A2Works-140K-5-Typefaces.po` | More of the word processor: typefaces, AppleWorks GS and text files, help and Print Screen |
 
-The hard disk image and the A2Convert disk come with version 2.5 and later.
+The hard disk image and the A2Convert disk come with version 2.5 and later, and the fifth 140K disk with version 4.0.
 
 | Word processor | Spreadsheet | Database |
 | --- | --- | --- |
 | ![Word processor](docs/word-processor.png) | ![Spreadsheet](docs/spreadsheet.png) | ![Database](docs/database.png) |
+
+## Typefaces and printing
+
+Since version 4.0, the word processor has six typefaces (A2Works, New York, Athens, Venice, Toronto and Monaco) and italic, as many as you like in one line. They need 64K or more of extra memory.
+
+![A text with several typefaces](docs/typefaces.png)
+
+- **Two kinds of text:** AppleWorks documents, with one typeface, for every Apple II; and AppleWorks GS documents, with typefaces and italic. Save As turns one kind into the other.
+- **On paper:** an Epson or an ImageWriter prints the lines with typefaces or italic as graphics. Draft prints everything as text, faster, with the styles that the printer has.
+- **One printer:** you choose it once, in Setup > Printers on the start screen.
 
 ## Languages
 
@@ -48,7 +59,7 @@ A2Convert comes with A2Works. It converts Word 97 (.doc), Excel 97 (.xls) and co
 
 ## Status
 
-A2Works still has rough edges. It has been tested on a real Apple IIgs (ROM 01, with a 3 MB memory expansion) and in emulators of the IIe and the IIgs. It has not yet been tested on a real IIe, on a IIc, or by exchanging files with the original AppleWorks. Work on copies of your documents. Suggestions and error reports are welcome in [Issues](../../issues).
+A2Works still has rough edges. It has been tested on a real Apple IIgs (ROM 01, with a 3 MB memory expansion) and in emulators of the IIe and the IIgs. It has not yet been tested on a real IIe, on a IIc, or by exchanging files with the original AppleWorks or AppleWorks GS. Work on copies of your documents. Suggestions and error reports are welcome in [Issues](../../issues).
 
 ## More
 
@@ -63,5 +74,6 @@ The disk images also contain software by others, which these terms do not cover:
 
 - The graphical toolkit and, on the disks called A2Desktop, the DeskTop programs, from the [Apple II DeskTop](https://github.com/a2stuff/a2d) project.
 - ProDOS 8, which is based on Apple's ProDOS.
+- The typefaces New York, Athens, Venice, Toronto and Monaco, which are Apple's designs and come from the Apple II DeskTop project.
 
 AppleWorks and Apple are trademarks of their owners. A2Works is not related to them.

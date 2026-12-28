@@ -1,11 +1,11 @@
-# A2Works 3.0: User Guide
+# A2Works 4.0: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
 
 A2Works is a word processor, a spreadsheet and a database for the Apple IIe,
 IIc and IIgs, in the graphical style of the Apple II DeskTop. It opens and
-saves AppleWorks 2.0 documents.
+saves AppleWorks 2.0 documents, and texts of the AppleWorks GS word processor.
 
 ## What you need
 
@@ -43,6 +43,8 @@ number of K free in a document shows how much more it can grow. With
 128K, one document can be open at a time, and A2Works tells you if you ask for
 a second one.
 
+The typefaces of the word processor need extra memory too: 64K is enough.
+
 With more extra memory, A2Works also reads the disk less often, and Undo can
 take back larger changes. When there is room, it keeps the word processor, the
 spreadsheet and the database in memory after you first use them, so going from
@@ -64,21 +66,25 @@ when you quit. The IIgs /RAM5 disk is not touched.
 | A2Works-140K-2-Sheet.po | Start screen and spreadsheet. |
 | A2Works-140K-3-Data.po | Start screen and database. |
 | A2Works-140K-4-Convert.po | A2Convert. |
+| A2Works-140K-5-Typefaces.po | For the word processor of disk 1: the typefaces, opening and saving AppleWorks GS and text files, help and Print Screen. |
 
 In ProDOS and DeskTop, the disks with DeskTop are called A2Desktop and the others
 A2Works. Use only one disk of each name at a time.
 
 **A2Convert** makes AppleWorks documents from Word 97 (.DOC), Excel 97 (.XLS) and
 comma-separated (.CSV) files, and the other way round. Open Convert.System in
-DeskTop, or start from disk 4. See A2Convert-1.2.10-Manual.pdf.
+DeskTop, or start from disk 4. See A2Convert-1.2.11-Manual.pdf.
 
 The 140K disks all have the same volume name, so you can swap them in one drive
-when A2Works asks. Keep your documents on a separate disk; disk 1 has
-about 9K free, and disks 2 and 3 are almost full. Programs take a
-little longer to start from them than from the 800K disks.
+when A2Works asks. The word processor starts from disk 1 and asks for disk 5
+when it needs it: "Please insert the disk with the file FONTS" or "with this part
+of A2Works". It can then ask for disk 1 again. Keep your documents on a
+separate disk, because disks 1, 2 and 3 are almost full. Programs take a little
+longer to start from them than from the 800K disks.
 
 **From DeskTop:** open the A2Desktop disk and double-click A2Works.System, or
-double-click a document. When you quit, you return to DeskTop.
+double-click a document. Open AppleWorks GS documents, such as TYPEFACES, from
+A2Works: DeskTop cannot open them. When you quit, you return to DeskTop.
 
 **On a hard disk:** copy A2WORKS.SYSTEM and the A2WORKS folder to the same
 folder. To open documents by double-clicking, also copy A2WORKS.SYSTEM to the
@@ -171,21 +177,52 @@ text for the word processor, a DIF file (for a spreadsheet or a database), a
 VisiCalc sheet, or text with database records (one entry on each line, or
 separated by tabs).
 
+**Open documents:** the start screen lists them on the right; choose one to return to
+it. An asterisk (*) next to a name means that the document has changes that you have
+not saved. It goes away when you save it. (GS) after the kind marks the texts that
+are AppleWorks GS documents.
+
 **On the start screen:** Disk > List Files (OA-L) lists a folder. Disk > Format a
 Disk prepares a new disk and erases everything on it. Setup > Document Folder
-chooses where Open looks first. Setup > Printers (OA-P) describes your printers.
+chooses where Open looks first. Setup > Printers (OA-P) chooses your printer.
 
 ## Word processor
 
-Text wraps as you type. Bold, underline, superscript and subscript are in the
-Style menu; alignment, spacing, indents and tab stops are in the Paragraph menu.
+A new text asks for its kind:
+
+| Kind | What it is |
+|---|---|
+| AppleWorks | The files of AppleWorks 2.0, for every Apple II. One typeface. |
+| AppleWorks GS: typefaces, italic | The files of the AppleWorks GS word processor. Six typefaces and italic, as many as you like in one line. |
+
+**Font** has the typefaces: A2Works, New York, Athens, Venice, Toronto and Monaco. Choose
+one and type, or select text first. The sample TYPEFACES shows several (on the 140K
+disks, it is on disk 5). They need extra memory. With 128K,
+a text that has them opens and keeps them, but shows them all as A2Works.
+
+In an AppleWorks document, a typeface or italic shows a message and changes nothing.
+To use them, choose File > Save As and AppleWorks GS. Save As also makes an AppleWorks
+document of an AppleWorks GS one, and asks before typefaces and italic are lost.
+A2Works never changes the kind by itself.
+
+AppleWorks GS documents have no markers, pauses, keyboard entries, skipped lines, triple space,
+characters or lines per inch, or proportional letters. When you open a document made
+with AppleWorks GS, letters get one size and one color, and a typeface that A2Works
+does not have shows as another one. A2Works tells you, because saving the document loses them: use
+Save As with another name to keep the original.
+
+Text wraps as you type. Bold (OA-B), italic (OA-G), underline (OA-U), superscript (OA-H)
+and subscript (OA-J) are in the Style menu, and Plain Text removes them; alignment, spacing, indents and tab stops are in the Paragraph menu.
 These and the margins in Page Setup apply from the current paragraph on. The line
 at the foot of the window shows the line and column of the cursor, how the
-paragraph is aligned, and the free memory.
+paragraph is aligned, the typeface and the styles at the cursor, and the free memory.
+There, B is bold, I italic, U underline, ^ superscript and v subscript.
 
 To select text, drag over it; above or below the window the text scrolls. Or
 click where it starts, hold Shift and click where it ends. Shift and the arrows
-select too. Where Shift does nothing, use Open Apple-click or OA-K.
+select too. Where Shift does nothing, use Open Apple-click or OA-K. What you type
+replaces the selected text; if that was a mistake, press OA-Z. After a typeface
+or a style, the text stays selected, so that you can apply another one.
 
 - **Show Formatting (OA-Y)** shows the formatting lines, which you can then delete.
 - **Header and Footer** open an area. What you type there prints on every page.
@@ -273,7 +310,8 @@ calculated columns (F). R chooses the records of the report, and O its options:
 title, only the totals of groups, a new page for each group, and page setup, with US Letter and A4. In its formula,
 the letters stand for categories and work runs from left to right, as in `D*2`.
 New Labels prints one block per record; each entry has a line and a column. Copy
-starts a report from another one. OA-P then lists the reports.
+starts a report from another one. OA-P then lists the reports. New table reports, like
+new spreadsheets, have margins of 1 inch on all four sides; Page Setup changes them.
 
 ## Moving data between documents
 
@@ -288,15 +326,23 @@ as much as fits in the free memory.
 
 ## Printing
 
-OA-P asks where to print: one of up to three printers, a text file, the
+OA-P asks where to print: your printer, a text file, the
 clipboard, the screen, a DIF file (spreadsheet and database) or a text file with
 each entry on a line (database). Space stops for a moment, Escape cancels.
 
-Describe the printers with Setup > Printers on the start screen: mark one and
-choose Edit (or press E, or double-click it), and OK when you have finished. Each
+**Typefaces on paper:** on an Epson or an ImageWriter, lines with typefaces or italic print as
+graphics, as you see them. This is slower than text. Mark **Draft** in the print window to
+print everything as text, faster, with the letters of the printer: typefaces are lost, and
+bold, underline, superscript and subscript stay, and italic too on an Epson. Lines can then be
+longer or shorter than on the screen. On other printers, and in text files, the
+document always prints as text.
+
+Choose your printer once, with Setup > Printers on the start screen: mark it and press
+Return. An asterisk (*) shows which one is in use; all of A2Works prints on it. To change
+the settings of a printer, mark it and choose Edit (or press E, or double-click it). Each
 has a name, slot, type (Epson, ImageWriter, plain text or your own codes), line
 feeds, and a stop after each page. On a IIc the printer port is slot 1. File >
-Print Screen prints a picture of the screen on an Epson or an ImageWriter.
+Print Screen prints a picture of the screen at once, on an Epson or an ImageWriter.
 
 ## Making a language
 
@@ -321,4 +367,5 @@ Then choose it in Setup > Language; choose it again after each change.
 - The first time you go to the end of a very long text, A2Works counts its lines. At normal speed this takes about 10 seconds for each 100K. After that it is quick.
 - Quick File documents cannot be opened directly. Save them first as text (ASCII) or DIF files, or open and save them with AppleWorks.
 - If a printer does not print bold, underline or sizes correctly, compare its manual with the codes in Setup > Printers.
+- A2Convert does not read AppleWorks GS documents. Save them first as AppleWorks documents.
 - Keep a second copy of important documents on another disk.
