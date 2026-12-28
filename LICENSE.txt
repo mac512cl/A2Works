@@ -12,4 +12,5 @@ responsible for any loss of data or other damage that comes from their use.
 
 These terms do not cover the software by others in the disk images: the
 toolkit and programs of the Apple II DeskTop project
-(https://github.com/a2stuff/a2d) and ProDOS 8. They belong to their authors.
+(https://github.com/a2stuff/a2d), ProDOS 8, and the typefaces New York,
+Athens, Venice, Toronto and Monaco. They belong to their authors.

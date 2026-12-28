@@ -1,5 +1,28 @@
 # Changelog
 
+## Software v4.0 – 2026-12-28
+
+- New: typefaces in the word processor. The Font menu has six: A2Works, New York, Athens, Venice, Toronto and Monaco. A line can have several. They need extra memory (64K or more).
+- New: Italic (Open Apple-G) and Plain Text in the Style menu. Superscript and subscript show on the screen.
+- New: texts with typefaces or italic are AppleWorks GS word processor documents. A new text asks which kind you want, AppleWorks or AppleWorks GS, and Save As turns one into the other. In an AppleWorks document, choosing a typeface or italic shows a message.
+- New: documents made with AppleWorks GS can be opened. Letter sizes, colors and typefaces that A2Works does not have are lost when you save them, and A2Works says so.
+- New: on an Epson or an ImageWriter, lines with typefaces or italic print as graphics. Draft, in the print window, prints everything as text, with the styles that the printer has in text mode.
+- New: the list of open documents on the start screen shows (GS) after the kind of the texts that are AppleWorks GS documents.
+- New: the sample document TYPEFACES, on the disks with samples and on the 140K disk 5.
+- New: the foot of the window shows the typeface and the styles at the cursor.
+- Changed: typing, or pressing Return, with text selected replaces it. The text stays selected after a style command.
+- Changed: the cursor in the word processor is a thin line between two letters.
+- Changed: there are five 140K disks. The new one, disk 5, has the typefaces and other parts of the word processor. The word processor of disk 1 asks for it.
+- Changed: when the disk of a document is not in the drive, you can insert it and try again. Before, you had to choose the document again.
+- Fixed: copying the beginning of a text and pasting it in the middle of a line put its margins there as strange characters. This was in earlier versions too.
+- Changed: you choose your printer once, in Setup > Printers on the start screen. The print windows show only that one, and Print Screen prints on it without asking.
+- Changed: new spreadsheets and new table reports have margins of 1 inch on all four sides, as new texts do. Labels keep 0. Documents that you have already saved do not change.
+- New: a message when a table report is wider than the space between the margins.
+- Fixed: Print Screen prints the whole picture. Before, the first strip came out as letters on an ImageWriter, and the part of the text behind the print window could be missing. The menu bar is printed with no menu lit.
+- Changed: pictures and typefaces print correctly on an Epson with a parallel card that passes only 7 bits or takes control codes for itself, such as the Apple Parallel Interface Card.
+- The seven languages have the new texts.
+- A2Convert is now 1.2.11, with no change in how it works. It does not read AppleWorks GS documents.
+
 ## Software v3.0 – 2026-12-27
 
 - New: languages. Setup > Language, on the start screen, changes menus, windows, messages and help at once. A2Works comes in English, Dutch, French, German, Italian, Portuguese and Spanish. It starts in English and remembers your choice. The list shows the names of the languages in the one that is in use.
