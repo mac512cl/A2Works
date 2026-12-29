@@ -49,6 +49,13 @@ Since version 4.0, the word processor has six typefaces (A2Works, New York, Athe
 - **On paper:** an Epson or an ImageWriter prints the lines with typefaces or italic as graphics. Draft prints everything as text, faster, with the styles that the printer has.
 - **One printer:** you choose it once, in Setup > Printers on the start screen.
 
+## Spreadsheet and plain text
+
+Since version 4.1:
+
+- **Copy and paste:** in the spreadsheet, selecting, copying and pasting work much as they do in Microsoft Excel. The selection stays after a command, dotted lines mark what you copied, and pasting over a larger selection repeats it.
+- **Plain text:** Save As can save a text, a spreadsheet or a database as a plain text file, with one line for each paragraph, row or record.
+
 ## Languages
 
 Since version 3.0, the menus, windows, messages and help can be in English, Dutch, French, German, Italian, Portuguese or Spanish. Choose the language with Setup > Language on the start screen. Each language is a plain text file, which you can correct with a text editor, or use to add another one. The 140K disks and A2Convert are in English only.

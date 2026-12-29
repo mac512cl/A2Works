@@ -1,4 +1,4 @@
-# A2Works 4.0: User Guide
+# A2Works 4.1: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 24, 2026.
 Code written with Claude.
@@ -172,6 +172,16 @@ takes 5K to 8K of the memory for documents. The 140K disks have no room for
 languages, and A2Convert is in English only. To add a language, see
 "Making a language".
 
+**Kinds of file:** the last line of the Save As window chooses the kind; click one or press OA-K.
+Plain text makes a TXT file for other programs:
+
+- Word processor: each paragraph is one line, without styles, margins, headers or footers.
+- Spreadsheet: each row is one line, with a tab between cells, as you see them.
+- Database: each record is one line, with a tab between entries; all the records are written.
+
+The text file is a copy, with .TXT added to its name: the document stays open with its own
+name and still has to be saved. Only a new AppleWorks text without a name becomes the text file itself.
+
 **Files from other programs:** when you open a text file, A2Works asks if it is
 text for the word processor, a DIF file (for a spreadsheet or a database), a
 VisiCalc sheet, or text with database records (one entry on each line, or
@@ -201,7 +211,7 @@ disks, it is on disk 5). They need extra memory. With 128K,
 a text that has them opens and keeps them, but shows them all as A2Works.
 
 In an AppleWorks document, a typeface or italic shows a message and changes nothing.
-To use them, choose File > Save As and AppleWorks GS. Save As also makes an AppleWorks
+To use them, choose File > Save As and mark AppleWorks GS. Save As also makes an AppleWorks
 document of an AppleWorks GS one, and asks before typefaces and italic are lost.
 A2Works never changes the kind by itself.
 
@@ -236,7 +246,7 @@ or a style, the text stays selected, so that you can apply another one.
 - **Page Setup** also chooses proportional letters, for printers that have them.
 - **Sticky Space** (OA-Space) keeps two words on one line.
 - **Print Merge** (Print menu) prints one copy for each record in a database. Mark the places with Merge Field (OA-M). Try LETTER with PEOPLE.
-- Plain text (TXT) files can be opened. To save plain text, print to "Text file on disk".
+- Plain text (TXT) files can be opened. To save plain text, choose File > Save As and mark Plain text.
 
 ## Spreadsheet
 
@@ -251,9 +261,13 @@ the start and Down to the end. Return accepts and Escape cancels. While you
 type a new formula, Left and Right also move the cursor, unless they are
 pointing at a cell; then click in the formula or press OA-U.
 
-To select a block, click its first cell and then Shift-click the last one, or
-hold Shift and press the arrows. An arrow without Shift ends a selection made
-with the arrows. The Shift key works for this on a IIgs, on a Platinum IIe
+To select a block, drag from its first cell to the last one; past the edge of the
+window the sheet scrolls. Or click the first cell and then Shift-click the last
+one, or hold Shift and press the arrows. Click or drag on the row numbers or the
+column letters for whole rows or columns, and click the corner between them for
+the whole sheet. The active cell, where you started, is the one that is not
+inverted: what you type goes there. The selection stays after a command. A click
+or an arrow without Shift ends it. The Shift key works for this on a IIgs, on a Platinum IIe
 (with numeric keypad) and on a IIe with the shift key modification. On other
 IIe computers and on the IIc, Open Apple-click the last cell, or use OA-K.
 
@@ -276,9 +290,21 @@ Functions: @ABS @AND @AVG @CHOOSE @COUNT @ERROR @IF @INT @ISERROR @ISNA @LOOKUP
 | Calculate now | OA-R |
 | Other window | OA-J |
 
+**Copying and moving:** select the cells, press OA-C (copy) or OA-X (move), go to
+the cell for the top left corner and press OA-V. Dotted lines above and below show
+what will be pasted. You can paste a copy as often as you like. Return also pastes,
+and takes the lines away; Escape only takes them away. To fill several cells, copy
+one, select the others and paste. A block repeats itself if you select two or more
+times its rows or columns.
+
+Cells that you cut stay in their place until you paste them. If you change
+something else before that, or paste in another document, the cells are copied and
+not moved.
+
 When you copy and paste formulas, their cell references are adjusted to the new
-place. If you cut them instead, they keep pointing at the same cells. Number
-formats apply to cells that hold something.
+place. If you cut them instead, they keep pointing at the same cells, and the
+formulas that use the cells you moved follow them. Number formats apply to cells
+that hold something.
 
 **Protection:** the cell format says if a cell takes everything, only labels,
 only values, or nothing. Format > Standard turns protection off and on for the
@@ -321,20 +347,23 @@ new spreadsheets, have margins of 1 inch on all four sides; Page Setup changes t
 | Spreadsheet | Database | Edit > Copy for Database, then paste |
 | Database | Word processor or spreadsheet | Edit > Copy as Text, then paste |
 
+In a spreadsheet, cells copied with Copy as Text or Copy for Database are pasted as
+cells, like those of Copy.
+
 The clipboard survives closing a document. It holds up to 31K, or
 as much as fits in the free memory.
 
 ## Printing
 
-OA-P asks where to print: your printer, a text file, the
-clipboard, the screen, a DIF file (spreadsheet and database) or a text file with
+OA-P asks where to print: your printer, the clipboard, the
+screen, a DIF file (spreadsheet and database) or a text file with
 each entry on a line (database). Space stops for a moment, Escape cancels.
 
 **Typefaces on paper:** on an Epson or an ImageWriter, lines with typefaces or italic print as
 graphics, as you see them. This is slower than text. Mark **Draft** in the print window to
 print everything as text, faster, with the letters of the printer: typefaces are lost, and
 bold, underline, superscript and subscript stay, and italic too on an Epson. Lines can then be
-longer or shorter than on the screen. On other printers, and in text files, the
+longer or shorter than on the screen. On other printers the
 document always prints as text.
 
 Choose your printer once, with Setup > Printers on the start screen: mark it and press
