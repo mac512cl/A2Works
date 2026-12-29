@@ -1,5 +1,24 @@
 # Changelog
 
+## Software v4.1 – 2026-12-29
+
+- Changed: in the spreadsheet, selecting, copying and pasting work much as they do in Microsoft Excel. The points that follow, up to Save As, are about the spreadsheet.
+- Changed: the selection stays after Copy, Cut, a format, a column width, a sort and the other commands. Before, only the last cell stayed marked. A click or an arrow without Shift ends it.
+- Changed: the cell where you start a selection is the active one. It is shown without inverting, the line above the sheet shows what it holds, and what you type goes there.
+- New: dotted lines above and below the cells that you copied or cut. Return pastes and takes them away, and Escape only takes them away.
+- New: the cells that you paste are selected, and you can paste the same copy again in other places.
+- New: pasting over a larger selection repeats what you copied. One cell fills the whole selection, and a block repeats itself if the selection is two or more times its rows or columns.
+- Changed: cells that you cut stay in their place until you paste them. Then they move, and the formulas that use them follow them.
+- Fixed: cells copied with Copy as Text and pasted in a sheet went all into the first column. Now the whole block is pasted, with its rows and columns. The same is true of Copy for Database.
+- New: dragging past the edge of the window scrolls the sheet and goes on selecting. Dragging along the row numbers or the column letters selects several, and the corner between them selects the whole sheet.
+- New: a click with Shift or Open Apple extends the selection.
+- New: Save As has a kind of file, Plain text, in the word processor, the spreadsheet and the database. It makes a TXT file with one line for each paragraph, row or record, and tabs between cells or entries. The document itself does not change.
+- Changed: in the word processor, the kind of document (AppleWorks or AppleWorks GS) is now chosen in the Save As window, not in a second one.
+- Changed: the print windows no longer have "Text file on disk". Save As takes its place.
+- Fixed: with 128K and the 140K disk 1, opening a text such as LETTER could show "The document is too long for the available memory" and nothing else. This was in version 4.0 too.
+- The seven languages have the new texts.
+- A2Convert is still 1.2.11.
+
 ## Software v4.0 – 2026-12-28
 
 - New: typefaces in the word processor. The Font menu has six: A2Works, New York, Athens, Venice, Toronto and Monaco. A line can have several. They need extra memory (64K or more).
@@ -21,7 +40,7 @@
 - Fixed: Print Screen prints the whole picture. Before, the first strip came out as letters on an ImageWriter, and the part of the text behind the print window could be missing. The menu bar is printed with no menu lit.
 - Changed: pictures and typefaces print correctly on an Epson with a parallel card that passes only 7 bits or takes control codes for itself, such as the Apple Parallel Interface Card.
 - The seven languages have the new texts.
-- A2Convert is now 1.2.11, with no change in how it works. It does not read AppleWorks GS documents.
+- A2Convert is now 1.2.11. Spreadsheets that it makes from Excel files have margins of 1 inch. It does not read AppleWorks GS documents.
 
 ## Software v3.0 – 2026-12-27
 
